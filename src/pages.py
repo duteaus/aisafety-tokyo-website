@@ -815,7 +815,7 @@ def outreach(ph):
 <h2>{h2}</h2>
 <p class="lede">{lede}</p>
 <p>{para}</p>
-<div class="strip-foot"><ul class="tags">{tg}</ul><a class="btn amber" href="https://drive.google.com/file/d/{DRIVE_IDS[pdf]}/view" target="_blank" rel="noopener">{btn} ↓</a></div>
+<div class="strip-foot"><ul class="tags">{tg}</ul><a class="btn amber" href="assets/docs/{pdf}" target="_blank" rel="noopener">{btn} ↓</a></div>
 </div>
 </article>
 '''

@@ -23,8 +23,9 @@ New pictures go in `public/assets/`; pages refer to them as `assets/...`.
 
 ## Things to know
 
-- The four outreach PDFs (academic and industry invitations, background brief, press release) open from Google Drive
-  links set in `DRIVE_IDS` in `src/pages.py`. Copies also sit in `public/assets/docs/`.
+- The four outreach PDFs (academic and industry invitations, background brief, press release) live in
+  `public/assets/docs/` and open in a new tab in the browser's own PDF viewer. To update one, replace the file with the
+  same name. (`DRIVE_IDS` in `src/pages.py` holds copies on Google Drive; the site no longer links to them.)
 - `public/viewer.html` and `public/assets/pdfjs/` are an older in-page PDF viewer, kept but not linked.
 - The contact address someone@aisafety.tokyo is a placeholder.
 - Look: Mt Fuji / Tokyo-at-dusk. Fonts DM Sans and Zen Kaku Gothic New; accent amber.
