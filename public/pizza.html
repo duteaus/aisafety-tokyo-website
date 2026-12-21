@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Safety Pizza · AI Safety 東京</title>
+<meta name="claude:search" content="AI Safety Tokyo&#x27;s evening meetup page with an event calendar over a dusk background with drifting city lights.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:150px 0 clamp(150px,16vw,220px)}
+.ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
+.lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
+.lights i{position:absolute;border-radius:50%;background:#ffcf8f;filter:blur(1px);opacity:.12;animation:drift 18s ease-in-out infinite alternate}
+.lights i:nth-child(3n){background:#fff}
+.lights.paused i{animation-play-state:paused}
+@keyframes drift{to{transform:translate(20px,-80px);opacity:.3}}
+.ev-grid{display:grid;grid-template-columns:minmax(0,37%) minmax(0,58%);gap:5%;align-items:start}
+@media (max-width:860px){.ev-grid{grid-template-columns:minmax(0,1fr);gap:48px}}
+.cal{background:rgba(28,27,24,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(236,160,91,.25);border-radius:20px;padding:24px 22px 18px;max-width:460px}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.cal-head h2{font-size:19px;margin:0;letter-spacing:0}
+.cal-head button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;font-size:24px;cursor:pointer}
+.cal-head button:hover{background:rgba(255,255,255,.1)}
+.cal table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:center;font-size:13px}
+.cal th{font-size:11px;font-weight:400;opacity:.6;height:36px}
+.cal td{height:46px}
+.cal td a,.cal td span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;text-decoration:none}
+.cal td a{border:1px solid var(--amber);color:#fff;box-shadow:0 0 14px rgba(236,160,91,.45)}
+.cal td a:hover{background:var(--amber);color:#24221e}
+.cal td .today{background:rgba(255,255,255,.16)}
+.cal-note{font-size:13px;min-height:20px;text-align:center;margin:8px 0 0;color:rgba(241,236,228,.7);max-width:none}
+.ev-copy h1{font:400 clamp(36px,4.4vw,56px)/1.15 "DotGothic16",monospace;letter-spacing:.06em;margin-bottom:.7em;color:#ffb35c;text-shadow:0 0 6px rgba(255,160,70,.9),0 0 18px rgba(236,120,40,.6);-webkit-mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px;mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px}
+.ev-copy p{color:rgba(241,236,228,.88)}
+.ev-copy a{color:#fff}
+.ev-more{text-align:center;margin:64px auto 0;max-width:760px}
+.ev-more h2{font-size:clamp(22px,2.4vw,32px);line-height:1.3;color:#fff;margin-bottom:28px}
+.ev-more a{color:var(--amber)}
+.pause{position:absolute;bottom:18px;right:22px;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:transparent;color:#fff;cursor:pointer;font-size:13px}
+.event-list{padding:clamp(70px,9vw,134px) 0 70px}
+.year-filter{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px clamp(14px,2.4vw,28px);margin:0 0 64px}
+.year-filter button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--ink);font:inherit;font-size:clamp(18px,1.8vw,22px);cursor:pointer;text-underline-offset:8px;text-decoration-thickness:1px}
+.year-filter button:hover{color:var(--accent)}
+.year-filter button[aria-pressed=true]{color:var(--accent);text-decoration:underline}
+.year-filter .sep{color:#a9a193;font-size:20px}
+.event-card[hidden]{display:none}
+.no-events{text-align:center;color:var(--mute);margin:0 auto 64px;max-width:52ch}
+.no-events[hidden]{display:none}
+.no-events a{color:var(--accent)}
+.event-card{display:grid;grid-template-columns:35% minmax(0,1fr);column-gap:40px;margin-bottom:68px;scroll-margin-top:24px}
+@media (max-width:767px){.event-card{grid-template-columns:minmax(0,1fr);row-gap:25px;margin-bottom:90px}}
+.event-image{position:relative;display:block;align-self:start;aspect-ratio:1.5;background:#e4ded3}
+.event-image img{width:100%;height:100%;object-fit:cover}
+.event-image.none{background:linear-gradient(180deg,#8a8781,#3b3935)}
+.date-badge{position:absolute;top:10px;left:10px;background:#f5f5f5;color:#121212;width:64px;min-height:75px;text-align:center;padding:6px}
+.date-badge span{display:block;font-size:15px}
+.date-badge strong{display:block;font-size:30px;font-weight:400;line-height:1.3}
+.event-info{display:flex;flex-direction:column;align-items:flex-start}
+.event-info .event-link{margin-top:auto;padding-top:10px}
+.event-info h2{font-size:clamp(20px,1.9vw,26px);line-height:1.2;margin-bottom:10px;letter-spacing:-.01em}
+.event-meta{font-size:13.5px;line-height:1.5;color:var(--mute)}
+.event-meta div{margin:0}
+.event-location{margin-top:4px}
+.calendar-links{margin-top:4px}
+.event-meta a{color:inherit;text-decoration:none}
+.event-meta a:hover{color:var(--accent)}
+.event-link{display:inline-block;margin-top:10px;font-size:15px;color:var(--accent);text-decoration:none}
+.event-link:hover{text-decoration:underline}
+.excerpt{margin-top:12px;font-size:15px;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden}
+.excerpt p{margin:0 0 .6em;max-width:none}
+@media (max-width:1000px){.excerpt{-webkit-line-clamp:3;line-clamp:3}}
+@media (max-width:767px){.excerpt{-webkit-line-clamp:5;line-clamp:5}}
+.excerpt a{color:var(--accent)}
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" class="on" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html" aria-current=page>AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<main>
+<section class="ev-intro"><div class="lights" aria-hidden="true"></div>
+<div class="wrap">
+<div class="ev-grid">
+<div class="cal" aria-label="Event calendar" role="region">
+<div class="cal-head"><button type="button" data-m="-1" aria-label="Previous month">‹</button><h2 id="cal-month"></h2><button type="button" data-m="1" aria-label="Next month">›</button></div>
+<table><thead><tr><th>Su</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th><th>Sa</th></tr></thead><tbody id="cal-days"></tbody></table>
+<p class="cal-note" id="cal-note"></p>
+</div>
+<div class="ev-copy"><h1>AI Safety Pizza</h1><p>Evening meetups for anyone curious about AI safety — curated talks, structured networking, and pizza.</p><p>Come to meet researchers, engineers, policymakers and students working on AI safety in Tokyo. No background required.</p><p>To hear about the next meetup, please email <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a>.</p></div>
+</div>
+<div class="ev-more"><h2>Scroll down to see our meetups.</h2><h2>If you’re interested in joining, please email <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></h2></div>
+</div>
+<button class="pause" type="button" aria-label="Pause background animation">Ⅱ</button>
+</section>
+<script type="application/json" id="cal-data">[{"date": "2026-12-17", "title": "AI Security & Governance Roundtable: Perspectives from Singapore and Tokyo", "id": "ai-security-governance-roundtable"}]</script>
+<section class="event-list" aria-label="AI Safety Pizza events"><div class="wrap">
+<div class="year-filter" role="group" aria-label="Show meetups by year"><button type="button" data-year="2027" aria-pressed="false">2027</button><span class="sep" aria-hidden="true">|</span><button type="button" data-year="2026" aria-pressed="false">2026</button></div>
+<p class="no-events" hidden>No meetups scheduled for this year yet — check back soon, or email <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a> to hear about the next one.</p>
+<article class="event-card" id="ai-security-governance-roundtable" data-year="2026"><div class="event-image"><img src="assets/events/pizza-2026-12.jpg" alt="" loading="lazy" width="672" height="448"><span class="date-badge"><span>Dec</span><strong>17</strong></span></div>
+<div class="event-info"><h2>AI Security &amp; Governance Roundtable: Perspectives from Singapore and Tokyo</h2><div class="event-meta"><div>Thursday 17 December 2026</div><div>18:30 – 21:00</div><div class="event-location">Impact HUB Tokyo <a href="https://www.google.com/maps/search/?api=1&amp;query=35.6339253%2C139.70813429999998&amp;query_place_id=ChIJN8ZpFiOLGGARl5gv5fDdSjo">(map)</a></div><div><a href="https://luma.com/d71y0qi0">Register on Luma</a></div><div class="calendar-links"><a href="https://www.google.com/calendar/render?action=TEMPLATE&text=AI+Security+%26+Governance+Roundtable%3A+Perspectives+from+Singapore+and+Tokyo&dates=20261217T093000Z%2F20261217T120000Z&location=Impact+HUB+Tokyo">Google Calendar</a></div></div><div class="excerpt"><p>Join AI Safety Tokyo for an informal evening roundtable on AI security, AI governance and cybersecurity, bringing together practitioners from Japan and Southeast Asia.</p></div><a class="event-link" href="meetup.html#ai-security-governance-roundtable">View Event →</a></div></article>
+</div></section>
+<section class="cta"><div class="wrap">
+<h2>Want to host or speak at a meetup?</h2><p>We’re always looking for speakers and venues in Tokyo. Get in touch and tell us what you’d like to share.</p>
+<a class="btn amber" href="mailto:someone@aisafety.tokyo">Get in touch</a><span class="mail">someone@aisafety.tokyo</span>
+</div></section>
+</main>
+<footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>

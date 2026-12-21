@@ -1,0 +1,77 @@
+/* AI Safety 東京 — palette taken from the Fuji-at-dusk hero and logo:
+   dusk grey sky, sand haze, amber glow, ember horizon, charcoal ridge, city lights */
+:root{color-scheme:light;
+--paper:light-dark(#eeebe5,#1c1b18);--paper2:light-dark(#e4ded3,#23211d);--card:light-dark(#f8f6f1,#272520);
+--ink:light-dark(#211f1b,#ece6dc);--mute:light-dark(#5b564c,#b2aa9b);--line:light-dark(#cec6b7,#3a3630);
+--accent:light-dark(#a3502a,#eca05b);--amber:#eca05b;--ember:#c96a3c;--night:#24221e;
+--sans:"DM Sans","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+--jp:"DM Sans","Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN",sans-serif}
+:root[data-theme]{color-scheme:light}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{font-weight:500;line-height:1.08;margin:0 0 .45em;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,56px)}h2{font-size:clamp(30px,3.6vw,46px)}h3{font-size:21px;line-height:1.25;letter-spacing:0}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(18px,4vw,44px)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.jp{font-family:"Zen Kaku Gothic New",var(--sans)}
+
+/* ---------- page header with the photo ---------- */
+.ph{position:relative;min-height:min(80vh,660px);display:flex;align-items:center;color:#fff;background:#3b3935;overflow:hidden;isolation:isolate}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;z-index:-2}
+.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(38,36,32,.62),rgba(38,36,32,.2) 50%,rgba(28,26,22,0) 72%,rgba(28,26,22,.5))}
+.ph .wrap{width:100%;padding-top:130px;padding-bottom:clamp(150px,18vw,210px);position:relative}
+.ph h1{max-width:17ch}
+.ph .lead{font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.9);max-width:56ch}
+.kanji{position:absolute;right:clamp(24px,5vw,72px);top:118px;z-index:-1;writing-mode:vertical-rl;font:400 clamp(60px,6vw,84px)/1 "DotGothic16",monospace;letter-spacing:.1em;color:#ffb35c;text-shadow:0 0 6px rgba(255,160,70,.9),0 0 18px rgba(236,120,40,.6);pointer-events:none}.kanji span{display:block;-webkit-mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px;mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px}
+@media (max-width:760px){.kanji{display:none}}
+.eye{font-size:15px;color:var(--accent);margin:0 0 14px;display:flex;gap:10px;align-items:baseline}
+.eye span{font-family:var(--jp);opacity:.75}
+.ph .eye,.band .eye,.cta .eye{color:var(--amber)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{border:1px solid rgba(255,255,255,.38);border-radius:999px;padding:7px 15px;font-size:14px;background:rgba(255,255,255,.07);backdrop-filter:blur(4px)}
+
+/* ---------- sections ---------- */
+.sec{padding:clamp(64px,9vw,120px) 0}
+.alt{background:var(--paper2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.big-lead{font-size:clamp(19px,1.9vw,23px);line-height:1.5}
+
+/* dusk band: the upper sky of the photo, with a faint city grid and a horizon glow */
+.band{position:relative;color:#f1ece4;background:linear-gradient(180deg,#615f5b 0%,#4b4944 42%,#33312c 100%);overflow:hidden;isolation:isolate}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
+.band p{color:rgba(241,236,228,.86)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;background:#f7f3ec;color:#24221e;text-decoration:none;font-weight:500;transition:transform .2s,box-shadow .2s}
+.btn:hover{box-shadow:0 0 0 5px rgba(236,160,91,.38);transform:translateY(-1px)}
+.btn.amber{background:var(--amber)}
+.arrow{display:inline-flex;gap:8px;align-items:center;color:var(--accent);font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.arrow::after{content:"→"}
+
+/* closing call to action: night city */
+.cta{position:relative;background:#24221e;color:#f1ece4;text-align:center;padding:clamp(90px,11vw,150px) 0 clamp(130px,14vw,190px);overflow:hidden;isolation:isolate}
+.cta::before{content:"";position:absolute;inset:auto -10% -40% -10%;height:80%;z-index:-1;background:radial-gradient(50% 60% at 60% 100%,rgba(236,160,91,.42),transparent 70%)}
+.cta::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;z-index:-1;background-image:radial-gradient(circle,rgba(255,214,150,.75) 1px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.45) 1px,transparent 1.6px);background-size:17px 11px,29px 19px;background-position:0 0,7px 4px;-webkit-mask-image:linear-gradient(0deg,#000 10%,transparent);mask-image:linear-gradient(0deg,#000 10%,transparent)}
+.cta h2{max-width:18ch;margin-inline:auto}
+.cta p{margin-inline:auto;color:rgba(241,236,228,.82)}
+.cta .mail{display:block;margin-top:14px;font-size:14px;color:rgba(241,236,228,.7)}
+
+/* ---------- footer with the Fuji ridge ---------- */
+.foot{position:relative;background:#1c1b18;color:#d6cfc3;padding:64px 0 34px;font-size:15px}
+.ridge{position:absolute;bottom:100%;left:0;width:100%;height:clamp(36px,6vw,80px);display:block}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(5,minmax(0,1fr));gap:28px}
+.fgrid h2{font-size:22px;color:#fff}
+.fgrid h3{font-size:14px;color:var(--amber);font-weight:500;margin-bottom:10px}
+.fgrid ul{list-style:none;margin:0;padding:0}
+.fgrid li a{display:inline-block;padding:4px 0;text-decoration:none;color:#c9c1b4}
+.fgrid li a:hover{color:#fff;text-decoration:underline}
+.legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9a9285;max-width:none}
+@media (max-width:1100px){.fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+@media (max-width:600px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+@media (min-width:375px){.nw{white-space:nowrap}}

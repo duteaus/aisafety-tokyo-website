@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who we are · AI Safety 東京</title>
+<meta name="claude:search" content="AI Safety Tokyo&#x27;s team page with the executive board and a directory of members and honoured guests, in a dusk palette with sunset-gradient avatars.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,28px);margin-top:44px}
+.board .person:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - clamp(18px,2.6vw,28px))/2)}
+@media (max-width:900px){.board{grid-template-columns:minmax(0,1fr)}.board .person:last-child:nth-child(odd){width:100%}}
+.person{display:grid;grid-template-columns:92px minmax(0,1fr);gap:24px;padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:22px;background:var(--card)}
+.av{width:92px;height:92px;border-radius:50%;object-fit:cover;display:grid;place-items:center;color:#fff;font-weight:500;font-size:28px;letter-spacing:.04em;background:linear-gradient(160deg,#8a8a8a,#3a3a3a)}
+.person h3{font-size:24px;margin-bottom:4px}
+.person .deg{font-size:18px;color:var(--mute);letter-spacing:0}
+.person .role{color:var(--accent);font-size:15px;margin:0}
+.person .aff{color:var(--mute);font-size:14px;margin:4px 0 14px}
+.person p{font-size:16px}
+.person .arrow{font-size:15px}
+@media (max-width:520px){.person{grid-template-columns:minmax(0,1fr)}.av{width:72px;height:72px;font-size:22px}}
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 34px;list-style:none;padding:0;margin:40px 0 0}
+.members li{padding:15px 0;border-top:1px solid var(--line)}
+.members b{display:block;font-weight:500}
+.members a,.members span{color:var(--mute);font-size:14.5px;text-decoration:none;line-height:1.45;display:inline-block}
+.members a:hover{color:var(--accent);text-decoration:underline}
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" class="on" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html" aria-current=page>Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<section class="ph"><img src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset">
+<div class="wrap">
+<p class="eye">Who we are</p>
+<h1>The people building AI Safety Tokyo.</h1>
+<p class="lead">AI Safety Tokyo is a general incorporated association (一般社団法人) based in Tokyo. Our executive board brings together expertise in technical research, engineering, governance, and community building.</p>
+
+</div></section>
+<main>
+<section class="sec"><div class="wrap">
+<p class="eye">Executive board <span lang="ja">理事会</span></p>
+<h2>Our directors</h2>
+<div class="board">
+<article class="person"><img class="av" src="assets/people/kazuki-kimura.jpg" alt="" width="92" height="92"><div>
+<h3>Kazuki Kimura</h3><p class="role">Representative Director</p><p class="aff">Research Lead, Citadel AI · Community Lead, ALIGN</p><p>Previously on the International Affairs team at the Japan AI Safety Institute, Kazuki now leads research at Citadel AI, working with Japan AISI on AI testing and evaluation. He brought the TARA technical AI safety accelerator to Tokyo and ran its first cohort, and facilitates Japanese-language BlueDot Impact courses.</p></div></article>
+<article class="person"><img class="av" src="assets/people/esa-koskinen.jpg" alt="" width="92" height="92"><div>
+<h3>Esa Koskinen</h3><p class="role">Director</p><p class="aff">Full Stack Engineer, Reaktor Japan</p><p>A Finnish software engineer with 20+ years of experience, based in Tokyo and fluent in Japanese. One of AI Safety Tokyo’s most consistent members, Esa brings a practitioner’s perspective on how safety research translates into deployable systems.</p></div></article>
+<article class="person"><img class="av" src="assets/people/harold-godsoe.jpg" alt="" width="92" height="92"><div>
+<h3>Harold Godsoe<span class="deg">, LLM, JD</span></h3><p class="role">Director</p><p class="aff">Head of Legal, Noeon Research · Counsel, Kojima Law Offices</p><p>AI Safety Tokyo’s governance and regulation lead. Harold bridges the technical and policy tracks and anchors the group’s hosting at Kojima Law Offices.</p></div></article>
+<article class="person"><img class="av" src="assets/people/van-nguyen.jpg" alt="" width="92" height="92"><div>
+<h3>Van Nguyen<span class="deg">, PhD</span></h3><p class="role">Director</p><p class="aff">Research Director, Z&amp;Alpha Initiative · Publisher, Oddly normal (podcast &amp; books)</p><p>Educator, book publisher, and podcaster with over a decade of community building and science education. Van develops academic partnerships, publishes foundational AI texts, and connects AI Safety Tokyo with AI safety networks across Asia.</p></div></article>
+<article class="person"><img class="av" src="assets/people/blaine-william-rogers.jpg" alt="" width="92" height="92"><div>
+<h3>Blaine William Rogers</h3><p class="role">Founder, Director</p><p class="aff">Research Communications Officer, Noeon Research</p><p>Blaine founded AI Safety 東京 in January 2023. At Noeon Research he works as Research Communications Officer, and at AI Safety Tokyo he leads its annual conference, which brings Japan-based researchers together with leading AI safety groups from abroad.</p></div></article>
+</div>
+</div></section>
+<section class="sec alt adv"><div class="wrap">
+<p class="eye">Advisory board <span lang="ja">顧問</span></p>
+<h2>Special Advisers</h2>
+<div class="board">
+<article class="person"><img class="av" src="assets/people/andre-roehm.jpg" alt="" width="92" height="92"><div>
+<h3>André Röhm<span class="deg">, PhD</span></h3><p class="role">Special Adviser</p><p class="aff">Project Associate Professor, Information Physics &amp; Computing, The University of Tokyo</p><p>A physicist by training (PhD, TU Berlin), André researches information theory and the computational power of complex dynamical systems, including reservoir computing and photonic approaches to machine learning.</p></div></article>
+<article class="person"><img class="av" src="assets/people/colin-rowat.jpg" alt="" width="92" height="92"><div>
+<h3>Colin Rowat<span class="deg">, PhD</span></h3><p class="role">Special Adviser</p><p class="aff">Senior Research Scientist, Rakuten Institute of Technology</p><p>An interdisciplinary economic theorist based in Tokyo, Colin brings economics and finance insight to multidisciplinary teams. He was previously at the University of Birmingham, the Turing Institute, G-Research and the Economist Intelligence Unit.</p></div></article>
+<article class="person"><img class="av" src="assets/people/julian-schrittwieser.jpg" alt="" width="92" height="92"><div>
+<h3>Julian Schrittwieser</h3><p class="role">Special Adviser</p><p class="aff">AI researcher, Anthropic</p><p>Julian joined Anthropic after a decade at Google DeepMind, where he was a core contributor to AlphaGo, AlphaZero and MuZero, and first author of the MuZero paper.</p></div></article>
+</div>
+</div></section>
+<section class="sec"><div class="wrap">
+<p class="eye">Community <span lang="ja">仲間たち</span></p>
+<h2>Members and honoured guests</h2>
+<ul class="members"><li><b>Eliezer Yudkowsky</b><span>Machine Intelligence Research Institute, Senior Research Fellow</span></li><li><b>Kaitlan Melone</b><a href="https://www.linkedin.com/in/kaitlan-melone-691704122/">Noeon Research, Operations and Talent Acquisition Liaison</a></li><li><b>Shuto Araki</b><a href="https://linkedin.com/in/shuto-araki/">Amazon Web Services, Solutions Architect II</a></li><li><b>Domenic Denicola</b><a href="https://www.linkedin.com/in/domenicdenicola/">Google, Staff Software Engineer</a></li><li><b>Brandon Wilson</b><a href="https://rainlab.co.jp/">Rainlab, Software Engineer</a></li><li><b>Saurabh Kumar</b><a href="https://www.linkedin.com/in/saurabh-kumar-82417a137/">Adora, Co-Founder</a></li><li><b>Kenneth Ong</b><a href="https://www.linkedin.com/in/kenneth-ongjk/">ST Engineering, Senior Research Engineer</a></li><li><b>Shun Yoshizawa</b><a href="https://loop.frontiersin.org/people/2401403/bio">CIRL @ U Tokyo, PhD Student</a></li><li><b>Akaki Kuumeri</b><a href="https://www.linkedin.com/in/akaki-kuumeri/">Akaki Controllers, Founder</a></li><li><b>Alyssa Yap</b><a href="https://www.linkedin.com/in/alyssa-castillo-yap/">U Tokyo, Master’s Student</a></li><li><b>Luis Costigan</b><a href="https://eajapan.org/">Effective Altruism Japan, Founder</a></li><li><b>Masayuki “Moon” Nagai</b><a href="https://linkedin.com/in/masayuki-moon-nagai">RIKEN, Research Assistant</a></li><li><b>Rungsiman Naratwong</b><a href="https://www.linkedin.com/in/rungsiman/">National Institute of Informatics, Research Assistant</a></li><li><b>JT Booth</b><a href="https://www.linkedin.com/in/jtbooth/">Bodygram, Senior Software Engineer</a></li><li><b>Dr. Marcin Konowalczyk</b><a href="https://www.linkedin.com/in/marcin-konowalczyk-838b3a80/">Blue Copal, Snake Wrangler</a></li><li><b>Kaja Molińska</b><a href="https://www.linkedin.com/in/kajamolinska/">Lex Dinamica, Data Privacy Consultant</a></li><li><b>Andrei Krutikov</b><a href="https://www.linkedin.com/in/andrei-krutikov/">Noeon Research, CEO</a></li><li><b>Kenny Song</b><a href="https://www.linkedin.com/in/kennysong/">Citadel AI, Co-Founder</a></li><li><b>Marko Simic</b><a href="https://www.linkedin.com/in/simicvm/">Ascent Robotics, CTO</a></li><li><b>Ken Mogi</b><a href="https://en.wikipedia.org/wiki/Ken_Mogi">CIRL @ U Tokyo, Project Professor</a></li><li><b>Nicky Pochinkov</b><a href="https://www.linkedin.com/in/nicky-pochinkov/">Independent AI Safety Researcher</a></li><li><b>Stephen Fowler</b><a href="https://www.linkedin.com/in/stephen-fowler-1579a7233">Independent AI Safety Researcher</a></li><li><b>Alana X</b><span>Independent AI Safety Researcher</span></li></ul>
+</div></section>
+<section class="cta"><div class="wrap">
+<h2>Want to get involved?</h2><p>Whether you are a researcher, a professional considering a pivot, a domain expert, or a funder, there is a role for you in shaping how transformative AI develops — from Japan.</p>
+<a class="btn amber" href="mailto:someone@aisafety.tokyo">Get in touch</a><span class="mail">someone@aisafety.tokyo</span>
+</div></section>
+</main>
+<footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+{
+  // Cloudflare settings for the AI Safety Tokyo website: static files only, no program and no database.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "aisafety-tokyo-website",
+  "compatibility_date": "2026-12-01",
+  // Every page, picture and script is served straight from /public
+  "assets": { "directory": "./public" }
+}

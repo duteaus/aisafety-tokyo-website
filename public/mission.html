@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our mission · AI Safety 東京</title>
+<meta name="claude:search" content="AI Safety Tokyo&#x27;s mission page: context, the talent gap, theory of change, two pillars of work and a roadmap. Dusk-toned bands, a Fuji skyline header and a station-style roadmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.sectors{list-style:none;margin:0;padding:0}
+.sectors li{padding:24px 0;border-top:1px solid var(--line);color:var(--mute)}
+.sectors li:last-child{border-bottom:1px solid var(--line)}
+.sectors b{display:flex;align-items:baseline;gap:12px;font-weight:500;font-size:21px;color:var(--ink);margin-bottom:6px}
+.sectors b span{font:400 15px var(--jp);color:var(--accent)}
+.gaps{display:grid;gap:20px}
+.gap{position:relative;overflow:hidden;padding:30px 30px 28px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.gap::after{content:"無";position:absolute;right:18px;top:-6px;font:400 110px/1 var(--jp);color:var(--accent);opacity:.1}
+.gap h3{font-size:24px}.gap p{color:var(--mute);margin:0}
+.flow{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.flow::before{content:"";position:absolute;left:10%;right:10%;top:14px;height:2px;background:linear-gradient(90deg,rgba(255,255,255,.3),var(--amber))}
+.flow li{position:relative;text-align:center;padding:0 10px}
+.flow li::before{content:"";display:block;width:30px;height:30px;margin:0 auto 16px;border-radius:50%;background:#3f3d38;border:2px solid var(--amber)}
+.flow li:first-child::before{border-style:dashed;border-color:rgba(255,255,255,.55)}
+.flow li:last-child::before{background:var(--amber);box-shadow:0 0 26px var(--amber)}
+.flow i{display:block;font:400 14px var(--jp);font-style:normal;color:var(--amber);margin-bottom:4px}
+.flow b{display:block;font-weight:500;font-size:19px;color:#fff}
+.flow small{display:block;color:rgba(241,236,228,.72);font-size:14px;line-height:1.45;margin-top:6px}
+@media (max-width:760px){.flow{grid-template-columns:minmax(0,1fr);gap:26px}.flow::before{left:14px;right:auto;top:14px;bottom:14px;width:2px;height:auto;background:linear-gradient(180deg,rgba(255,255,255,.3),var(--amber))}.flow li{text-align:left;padding-left:50px}.flow li::before{position:absolute;left:0;top:0;margin:0}}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(18px,3vw,32px);row-gap:0;margin-top:44px}
+@media (max-width:860px){.pillars{grid-template-columns:minmax(0,1fr)}.pillar{margin-bottom:20px}}
+.pillar{display:grid;grid-row:span 5;grid-template-rows:subgrid;align-content:start;position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3.4vw,42px)}
+.pillar .glyph{position:absolute;right:22px;top:14px;font:400 clamp(90px,10vw,130px)/1 var(--jp);color:var(--accent);opacity:.13}
+.pillar .eye{margin-bottom:8px}
+.pillar h3{font-size:clamp(24px,2.4vw,30px)}
+.pillar>p{color:var(--mute);max-width:44ch}
+.pillar ul{list-style:none;margin:10px 0 0;padding:0}
+.pillar li{padding:16px 0;border-top:1px solid var(--line);color:var(--mute);font-size:16px}
+.pillar li b{display:block;color:var(--ink);font-weight:500;font-size:17px;margin-bottom:2px}
+.pillar .map{justify-self:start;align-self:end;margin-top:22px}
+.rail{list-style:none;margin:60px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
+.rail::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:linear-gradient(90deg,rgba(255,255,255,.25),var(--amber) 40%,var(--ember))}
+.rail li{position:relative;padding-top:44px}
+.rail li::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#f1ece4;border:5px solid var(--amber);box-sizing:border-box}
+.rail .tag{font-size:14px;color:var(--amber)}
+.rail .num{font-size:clamp(36px,3.6vw,48px);font-weight:500;color:#fff;line-height:1;margin:12px 0 4px}
+.rail .unit{display:block;font-size:14px;color:rgba(241,236,228,.66);margin-bottom:16px}
+.rail h3{color:#fff}
+.rail p{font-size:15.5px}
+@media (max-width:980px){.rail{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}.rail::before{display:none}.rail li{border-top:2px solid rgba(236,160,91,.6);padding-top:34px}.rail li::before{top:-12px}}
+@media (max-width:560px){.rail{grid-template-columns:minmax(0,1fr)}}
+.band-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:end}
+@media (max-width:860px){.band-head{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" class="on" aria-haspopup="true">About</button><ul><li><a href="mission.html" aria-current=page>Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<section class="ph"><img src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset">
+<div class="wrap">
+<p class="eye">Our mission</p>
+<h1>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></h1>
+<p class="lead">We are a community working to get academics, students, and professionals in Japan thinking about and working in AI safety — helping people learn and connect, building what a national field needs to take root.</p><div class="chips"><span>100+ seminars since 2023</span><span>Bridging technical &amp; policy</span><span>Based in central Tokyo</span></div>
+<div class="kanji" lang="ja" aria-hidden="true" data-k="使命"><span>使命</span></div>
+</div></section>
+<main>
+<section class="sec"><div class="wrap two">
+<div>
+<p class="eye">Context <span lang="ja">背景</span></p>
+<h2>A field at an inflection point.</h2>
+<p class="big-lead">Awareness of advanced AI — and of its safety risks — has risen sharply across the Japanese public and policy world. But national attention has concentrated almost entirely on <strong>integration</strong>: putting AI to beneficial use, rather than building the capacity to make it safe.</p>
+<p>The result is a landscape with real momentum but a thin safety core. The people, institutions, and resources exist — they are simply scattered, and rarely pointed at frontier safety work.</p>
+</div>
+<ul class="sectors">
+<li><b>Government <span lang="ja">政府</span></b>Japan's AI Safety Institute focuses on benchmarks and evaluations, allocating much of the work to research-consulting firms — strong on real-world business conditions, still building depth in safety research.</li>
+<li><b>Industry <span lang="ja">産業</span></b>Companies and startups are shipping AI products with an immediate need for technical, legal, and security measures — but little in-house safety context to draw on.</li>
+<li><b>Academia <span lang="ja">学術</span></b>Research centers on AI for science. Awareness of frontline AI safety research remains low, with few channels into the international field.</li>
+</ul>
+</div></section>
+
+<section class="sec alt"><div class="wrap two">
+<div>
+<p class="eye">The gap <span lang="ja">課題</span></p>
+<h2>A world-class talent base — almost none of it aimed at AI safety.</h2>
+<p>Japan produces a deep, world-class engineering and research base. Yet global capacity in technical AI safety and governance remains critically limited, and virtually none of this top-percentile talent is funneled toward it.</p>
+<p>The talent flows almost entirely into traditional roles — not for lack of ability, but because the <strong>context and infrastructure</strong> to apply those skills to AI safety simply do not yet exist locally. Where the field does exist, it is fragmented: capable people and organizations working in isolation, unaware of one another.</p>
+</div>
+<div class="gaps">
+<div class="gap"><h3>No coordination</h3><p>Government, industry, and academia rarely meet across the technical–policy divide.</p></div>
+<div class="gap"><h3>No home</h3><p>No shared institution exists to turn latent talent into sustained safety contribution.</p></div>
+<div class="gap"><h3>No pathway</h3><p>Researchers and engineers have no clear route into AI safety — no local training, mentorship, or roles to move into.</p></div>
+</div>
+</div></section>
+
+<section class="sec band"><div class="wrap">
+<p class="eye">Theory of change <span lang="ja">変化の理論</span></p>
+<h2>From fragmentation to a coherent community.</h2>
+<p class="big-lead">Today Japan's AI safety landscape is fragmented — talented people, organizations, and resources exist, but they are scattered and disconnected. Our work is to weave them into a coherent community: one where people can learn from each other, communicate across the technical and policy divide, and collaborate on problems too large for any individual or organization alone. Each seminar, conference, and program is a thread in that fabric.</p>
+<ol class="flow">
+<li><i lang="ja">点在</i><b>Scattered</b><small>People, organizations, and resources exist but are disconnected</small></li>
+<li><i lang="ja">学ぶ</i><b>Learn</b><small>From each other</small></li>
+<li><i lang="ja">伝える</i><b>Communicate</b><small>Across the technical and policy divide</small></li>
+<li><i lang="ja">協働</i><b>Collaborate</b><small>On problems too large for any one organization</small></li>
+<li><i lang="ja">共同体</i><b>Coherent community</b><small>Each seminar, conference, and program a thread in the fabric</small></li>
+</ol>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eye">What we do <span lang="ja">活動</span></p>
+<h2>Two pillars: capacity building &amp; community building</h2>
+<p class="big-lead">Since 2023 we have run a sustained, technically serious seminar series out of central Tokyo — over one hundred sessions, each built around a single paper, report, or policy question. Around that core, our work falls into two pillars.</p>
+<div class="pillars">
+<article class="pillar"><span class="glyph" lang="ja" aria-hidden="true">学</span>
+<p class="eye">Pillar I <span lang="ja">学ぶ</span></p>
+<h3>Capacity building</h3>
+<p>Help researchers, engineers, and policy professionals build the skills to contribute to AI safety — from foundational courses to hands-on training and mentored projects.</p>
+<ul>
+<li><b>Monthly seminar series</b>Paper-by-paper study sessions spanning interpretability, alignment, capabilities forecasting, and AI governance.</li>
+<li><b>TARA Tokyo</b>The Technical Alignment Research Accelerator, bringing structured, hands-on safety training to Tokyo.</li>
+<li><b>Foundational courses</b>Training programs such as BlueDot Impact courses, executive seminars, cybersecurity bootcamps, AI safety hackathons, etc.</li>
+<li><b>Incubator program</b>Mentorship and support for researchers transitioning into AI safety research.</li>
+</ul>
+<a class="arrow map" href="technical.html">Explore AI Safety Tokyo’s training programs</a>
+</article>
+<article class="pillar"><span class="glyph" lang="ja" aria-hidden="true">繋</span>
+<p class="eye">Pillar II <span lang="ja">繋ぐ</span></p>
+<h3>Community building</h3>
+<p>Weaving researchers, institutions, and decision-makers into one ecosystem — across the technical–policy divide, and across borders.</p>
+<ul>
+<li><b>Universities</b>Helping build AI safety coursework, curricula, and research capacity at Japanese institutions.</li>
+<li><b>International conferences</b>Organizing annual conferences, connecting Japan-based researchers with leading groups abroad.</li>
+<li><b>Governments &amp; policy makers</b>Engaging policymakers with the international network of AI alignment researchers.</li>
+<li><b>Embassies &amp; AISIs</b>Co-organizing the 2026 International AI Safety Report Briefing and Panel Discussion with British Embassy Tokyo and the UK AI Security Institute.</li>
+</ul>
+<a class="arrow map" href="https://aisafety-com-jp.vercel.app/map">Explore Japan’s AI safety community map</a>
+</article>
+</div>
+</div></section>
+
+<section class="sec band"><div class="wrap">
+<div class="band-head">
+<div><p class="eye">Where we're going <span lang="ja">展望</span></p>
+<h2>Scaling up, connecting the pieces.</h2></div>
+<p>After operating as an all-volunteer organization since January 2023, our next step is to build a professionally staffed organization and expand our learning &amp; partnership programs.</p>
+</div>
+<ol class="rail">
+<li><span class="tag">Learning</span><div class="num">Monthly</div><span class="unit">seminars continue</span><h3>Scale practical education and training</h3><p>Continue monthly seminars, expand TARA &amp; BlueDot Impact programs, alongside new programs for AI cybersecurity.</p></li>
+<li><span class="tag">Projects</span><div class="num">20</div><span class="unit">fellows, with 8 mentors</span><h3>Turn learners into contributors</h3><p>Run a four-month incubator for 20 fellows in project teams, supported by eight mentors across technical safety, governance and policy, and communications. Weekly sessions and a speaker series lead to a final showcase.</p></li>
+<li><span class="tag">Community</span><div class="num">~100</div><span class="unit">at a one-day conference</span><h3>Create more ways to connect</h3><p>Launch evening meetups with curated talks and structured networking. Convene a one-day conference bringing together ~100 researchers, policymakers, lawyers, and engineers.</p></li>
+<li><span class="tag">Partnerships</span><div class="num">Embassies</div><span class="unit">briefing series</span><h3>Connect policy and practice</h3><p>Develop a briefing series to inform policymakers and ambassadors on AI safety progress, while deepening partnerships across universities, governments, embassies, and industry.</p></li>
+</ol>
+</div></section>
+<section class="cta"><div class="wrap">
+<h2>The window is narrow. Join us.</h2><p>Whether you are a researcher, a professional considering a pivot, a domain expert, or a funder, there is a role for you in shaping how transformative AI develops — from Japan.</p>
+<a class="btn amber" href="mailto:someone@aisafety.tokyo">Get in touch</a><span class="mail">someone@aisafety.tokyo</span>
+</div></section>
+</main>
+<footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Past conferences · AI Safety 東京</title>
+<meta name="claude:search" content="AI Safety Tokyo&#x27;s past conferences page: TAIS 2025 and TAIS 2024, each as a strip with a picture, description, figures and links, followed by a small photo gallery from TAIS 2024.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.strips{display:block}
+.strip{display:grid;grid-template-columns:35% minmax(0,1fr);column-gap:40px;margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
+.strip:last-child{margin-bottom:0}
+.strip-img{position:relative;align-self:start;aspect-ratio:1.5;background:#3b3935;overflow:hidden}
+.strip-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.strip-body{display:flex;flex-direction:column;align-items:flex-start}
+.strip-body .eye{font-size:13.5px;margin:0 0 6px}
+.strip-body h2{font-size:clamp(20px,1.9vw,26px);line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+.strip-body p{margin:0 0 .6em;font-size:15px;line-height:1.5;color:var(--mute);max-width:none}
+.strip-body p.lede{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:12.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.strip-foot{margin-top:auto;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-top:8px}.strip-foot .tags{margin:0}.strip-body .btn{flex:none;min-height:42px;padding:0 22px;font-size:15px;color:#24221e}
+@media (max-width:560px){.strip-foot{flex-direction:column;align-items:flex-start}}@media (max-width:860px){.strip{grid-template-columns:minmax(0,1fr);row-gap:25px;margin-bottom:90px}}
+.dirs-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:40px;align-items:start;margin-bottom:34px}
+.dirs-head h2{font-size:clamp(26px,2.6vw,36px);line-height:1.15;margin:0;letter-spacing:-.01em}
+.dirs-head p{margin:0 0 .7em;font-size:16px;line-height:1.6;color:var(--mute)}
+.dirs-head p:first-child{color:var(--ink)}
+.dirs{list-style:none;margin:0 0 clamp(70px,8vw,110px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:d}
+.dirs li{counter-increment:d;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;position:relative}
+.dirs li::before{content:counter(d,decimal-leading-zero);display:block;font:400 13px/1 "DotGothic16",monospace;color:var(--accent);letter-spacing:.08em;margin-bottom:12px}
+.dirs h3{font-size:18px;line-height:1.3;margin:0 0 8px}
+.dirs p{margin:0;font-size:14.5px;line-height:1.55;color:var(--mute)}
+.dirs-note{margin:-80px 0 clamp(70px,8vw,110px);font-size:15px;color:var(--mute)}
+@media (max-width:980px){.dirs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.dirs-head{grid-template-columns:1fr;row-gap:16px}}
+@media (max-width:560px){.dirs{grid-template-columns:1fr}}
+
+
+.strip-foot .btns{display:flex;gap:10px;flex-wrap:wrap}
+.strip-foot .btn.ghost{background:transparent;box-shadow:inset 0 0 0 1.5px #b8ab97}
+.strip-foot .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #b8ab97,0 0 0 5px rgba(236,160,91,.38)}
+.gallery{margin-top:clamp(70px,8vw,110px);padding-top:clamp(30px,4vw,44px);border-top:1px solid rgba(0,0,0,.12)}
+.gal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 18px}
+.gallery h3{font-size:clamp(20px,2vw,24px);font-weight:500;margin:0}
+.gal-nav{display:flex;align-items:center;gap:10px}
+.gal-count{font-size:13px;color:#6f685d;min-width:64px;text-align:right;font-variant-numeric:tabular-nums}
+.gal-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid #b8ab97;background:transparent;color:#24221e;font-size:18px;cursor:pointer;transition:background .2s,box-shadow .2s}
+.gal-btn:hover{background:#f7f3ec;box-shadow:0 0 0 5px rgba(236,160,91,.3)}
+.gal-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 28px)/3);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track img{width:100%;height:auto;aspect-ratio:1.5;object-fit:cover;display:block;border-radius:2px;scroll-snap-align:start;background:#d9d1c4}
+@media (max-width:900px){.gal-track{grid-auto-columns:calc((100% - 14px)/2)}}
+@media (max-width:560px){.gal-track{grid-auto-columns:100%}}
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<section class="ph"><img src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset">
+<div class="wrap">
+<p class="eye">Past conferences</p>
+<h1>Bringing the AI safety field to Tokyo.</h1>
+<p class="lead">Since 2024, AI Safety Tokyo and Noeon Research have co-organized TAIS, the Technical AI Safety Conference: a free, open gathering that connects researchers in Japan with leading AI safety groups from around the world.</p>
+
+</div></section>
+<main>
+<section class="sec"><div class="wrap">
+<div class="strips">
+
+<article class="strip" id="tais-2025">
+<div class="strip-img"><img src="assets/conference/tais2025.jpg" alt="The TAIS logo over cherry blossoms" width="1008" height="672" loading="lazy"></div>
+<div class="strip-body">
+<p class="eye">April 12, 2025 · Tokyo Midtown, Akasaka</p>
+<h2>TAIS 2025</h2>
+<p class="lede">A one-day workshop on AI safety, free and open to researchers and professionals at any stage of their career.</p>
+<p>Co-organized with Noeon Research, with support from Ashgro and ALIGN. The day was built around two workshops: Ryota Kanai (Araya, ALIGN) on global workspace theory and AI consciousness, and Adam Gleave (FAR.AI) on securing advanced AI. Two poster sessions presented 17 papers, from sparse autoencoders and singular learning theory to AI liability and shutdownable agents, and the day closed with an evening social.</p>
+<div class="strip-foot"><ul class="tags"><li>One day</li><li>2 workshops</li><li>17 posters</li></ul><div class="btns"><a class="btn ghost" href="https://www.tais2025.cc/proceedings" target="_blank" rel="noopener">Proceedings ↗</a><a class="btn amber" href="https://www.tais2025.cc/" target="_blank" rel="noopener">Website ↗</a></div></div>
+</div>
+</article>
+
+<article class="strip" id="tais-2024">
+<div class="strip-img"><img src="assets/conference/tais2024-hall.jpg" alt="The conference hall at Plaza Heisei before day one of TAIS 2024" width="1008" height="672" loading="lazy"></div>
+<div class="strip-body">
+<p class="eye">April 5–6, 2024 · Plaza Heisei, Odaiba</p>
+<h2>TAIS 2024</h2>
+<p class="lede">Our first conference: a two-day, non-archival academic conference run as a lecture series.</p>
+<p>Co-organized with Noeon Research, in collaboration with the AI Alignment Network, the AI Industry Foundation, and Reaktor Japan. Eighteen talks covered mechanistic and developmental interpretability, scalable oversight, agent foundations, causal incentives, and artificial life, with speakers from Anthropic, Google DeepMind, the Center for AI Safety, CHAI, MATS, Timaeus, and Araya. Dan Hendrycks gave the keynote on the WMDP benchmark, and the best poster award went jointly to Fazl Barez and Alex Spies.</p>
+<div class="strip-foot"><ul class="tags"><li>105 attendees</li><li>18 talks</li><li>~400 livestream viewers</li></ul><div class="btns"><a class="btn ghost" href="https://www.youtube.com/channel/UCKr9-OIxbA4TCJDsySVSUPQ" target="_blank" rel="noopener">Recordings ↗</a><a class="btn amber" href="https://tais2024.cc/" target="_blank" rel="noopener">Website ↗</a></div></div>
+</div>
+</article>
+
+</div>
+<div class="gallery">
+<div class="gal-head"><h3>Moments from TAIS</h3><div class="gal-nav"><span class="gal-count" id="gal-count" aria-live="polite"></span><button class="gal-btn" id="gal-prev" type="button" aria-label="Previous photos">←</button><button class="gal-btn" id="gal-next" type="button" aria-label="Next photos">→</button></div></div>
+<div class="gal-track" id="gal-track" tabindex="0" aria-label="Photos from TAIS">
+<img src="assets/conference/tais2024/01.jpg" alt="TAIS photo 1 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/02.jpg" alt="TAIS photo 2 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/03.jpg" alt="TAIS photo 3 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/04.jpg" alt="TAIS photo 4 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/05.jpg" alt="TAIS photo 5 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/06.jpg" alt="TAIS photo 6 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/07.jpg" alt="TAIS photo 7 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/08.jpg" alt="TAIS photo 8 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/09.jpg" alt="TAIS photo 9 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/10.jpg" alt="TAIS photo 10 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/11.jpg" alt="TAIS photo 11 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/12.jpg" alt="TAIS photo 12 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/13.jpg" alt="TAIS photo 13 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/14.jpg" alt="TAIS photo 14 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/15.jpg" alt="TAIS photo 15 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/16.jpg" alt="TAIS photo 16 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/17.jpg" alt="TAIS photo 17 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/18.jpg" alt="TAIS photo 18 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/19.jpg" alt="TAIS photo 19 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/20.jpg" alt="TAIS photo 20 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/21.jpg" alt="TAIS photo 21 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/22.jpg" alt="TAIS photo 22 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/23.jpg" alt="TAIS photo 23 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/24.jpg" alt="TAIS photo 24 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/25.jpg" alt="TAIS photo 25 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/26.jpg" alt="TAIS photo 26 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/27.jpg" alt="TAIS photo 27 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/28.jpg" alt="TAIS photo 28 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/29.jpg" alt="TAIS photo 29 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/30.jpg" alt="TAIS photo 30 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/31.jpg" alt="TAIS photo 31 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/32.jpg" alt="TAIS photo 32 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/33.jpg" alt="TAIS photo 33 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/34.jpg" alt="TAIS photo 34 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/35.jpg" alt="TAIS photo 35 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/36.jpg" alt="TAIS photo 36 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/37.jpg" alt="TAIS photo 37 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/38.jpg" alt="TAIS photo 38 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/39.jpg" alt="TAIS photo 39 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/40.jpg" alt="TAIS photo 40 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/41.jpg" alt="TAIS photo 41 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/42.jpg" alt="TAIS photo 42 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/43.jpg" alt="TAIS photo 43 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/44.jpg" alt="TAIS photo 44 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/45.jpg" alt="TAIS photo 45 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/46.jpg" alt="TAIS photo 46 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/47.jpg" alt="TAIS photo 47 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/48.jpg" alt="TAIS photo 48 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/49.jpg" alt="TAIS photo 49 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/50.jpg" alt="TAIS photo 50 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/51.jpg" alt="TAIS photo 51 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/52.jpg" alt="TAIS photo 52 of 53" width="840" height="560" loading="lazy" decoding="async">
+<img src="assets/conference/tais2024/53.jpg" alt="TAIS photo 53 of 53" width="840" height="560" loading="lazy" decoding="async">
+</div>
+</div>
+</div></section>
+</main>
+<script>
+(function () {
+  var tr = document.getElementById('gal-track'), cnt = document.getElementById('gal-count');
+  if (!tr) return;
+  var imgs = tr.querySelectorAll('img'), n = imgs.length;
+  function per() { return Math.max(1, Math.round(tr.clientWidth / imgs[0].getBoundingClientRect().width)); }
+  function step() { return imgs[1].offsetLeft - imgs[0].offsetLeft; }
+  function first() { return Math.round(tr.scrollLeft / step()); }
+  function update() { var a = first() + 1, b = Math.min(n, a + per() - 1); cnt.textContent = (a === b ? a : a + '–' + b) + ' / ' + n; }
+  function go(d) { var f = first() + d * per(); if (f > n - per()) f = d > 0 && first() >= n - per() ? 0 : n - per(); if (f < 0) f = d < 0 && first() === 0 ? n - per() : 0; tr.scrollTo({ left: f * step(), behavior: 'smooth' }); }
+  document.getElementById('gal-prev').onclick = function () { go(-1); restart(); };
+  document.getElementById('gal-next').onclick = function () { go(1); restart(); };
+  tr.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+  var timer = null, hold = false;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function restart() { clearInterval(timer); if (!still) timer = setInterval(function () { if (!hold && !document.hidden) go(1); }, 4000); }
+  ['mouseenter', 'focusin', 'touchstart'].forEach(function (ev) { tr.addEventListener(ev, function () { hold = true; }, { passive: true }); });
+  ['mouseleave', 'focusout'].forEach(function (ev) { tr.addEventListener(ev, function () { hold = false; }); });
+  tr.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+  window.addEventListener('resize', update);
+  update(); restart();
+})();
+</script><footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>

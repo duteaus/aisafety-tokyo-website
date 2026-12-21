@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technical AI safety · AI Safety 東京</title>
+<meta name="claude:search" content="AI Safety Tokyo&#x27;s technical training page: TARA Tokyo, FAST Tokyo and the Incubator Program, each shown as a strip with a dusk-themed illustration, a description and a link.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.strips{display:block}
+.strip{display:grid;grid-template-columns:35% minmax(0,1fr);column-gap:40px;margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
+.strip:last-child{margin-bottom:0}
+.strip-img{position:relative;align-self:start;aspect-ratio:1.5;background:#3b3935;overflow:hidden}
+.strip-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.strip-body{display:flex;flex-direction:column;align-items:flex-start}
+.strip-body .eye{font-size:13.5px;margin:0 0 6px}
+.strip-body h2{font-size:clamp(20px,1.9vw,26px);line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+.strip-body p{margin:0 0 .6em;font-size:15px;line-height:1.5;color:var(--mute);max-width:none}
+.strip-body p.lede{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:12.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.strip-foot{margin-top:auto;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-top:8px}.strip-foot .tags{margin:0}.strip-body .btn{flex:none;min-height:42px;padding:0 22px;font-size:15px;color:#24221e}
+@media (max-width:560px){.strip-foot{flex-direction:column;align-items:flex-start}}@media (max-width:860px){.strip{grid-template-columns:minmax(0,1fr);row-gap:25px;margin-bottom:90px}}
+.dirs-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:40px;align-items:start;margin-bottom:34px}
+.dirs-head h2{font-size:clamp(26px,2.6vw,36px);line-height:1.15;margin:0;letter-spacing:-.01em}
+.dirs-head p{margin:0 0 .7em;font-size:16px;line-height:1.6;color:var(--mute)}
+.dirs-head p:first-child{color:var(--ink)}
+.dirs{list-style:none;margin:0 0 clamp(70px,8vw,110px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:d}
+.dirs li{counter-increment:d;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;position:relative}
+.dirs li::before{content:counter(d,decimal-leading-zero);display:block;font:400 13px/1 "DotGothic16",monospace;color:var(--accent);letter-spacing:.08em;margin-bottom:12px}
+.dirs h3{font-size:18px;line-height:1.3;margin:0 0 8px}
+.dirs p{margin:0;font-size:14.5px;line-height:1.55;color:var(--mute)}
+.dirs-note{margin:-80px 0 clamp(70px,8vw,110px);font-size:15px;color:var(--mute)}
+@media (max-width:980px){.dirs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.dirs-head{grid-template-columns:1fr;row-gap:16px}}
+@media (max-width:560px){.dirs{grid-template-columns:1fr}}
+
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" class="on" aria-haspopup="true">Training</button><ul><li><a href="technical.html" aria-current=page>Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<section class="ph"><img src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset">
+<div class="wrap">
+<p class="eye">Technical AI safety</p>
+<h1>Build the skills to make AI safe.</h1>
+<p class="lead">AI Safety Tokyo organizes and hosts multiple technical AI Safety programs all year round to help researchers, engineers, and policy professionals build the skills to contribute to AI safety — from foundational courses to hands-on training and mentored projects.</p>
+
+</div></section>
+<main>
+<section class="sec"><div class="wrap">
+<div class="strips">
+
+<article class="strip" id="tara">
+<div class="strip-img"><img src="assets/training/tara.svg" alt="" width="800" height="600"></div>
+<div class="strip-body">
+<p class="eye">Foundational course</p>
+<h2>TARA Tokyo</h2>
+<p class="lede">TARA, the Technical Alignment Research Accelerator, is a 14-week part-time course that teaches the technical foundations of AI safety, based on the ARENA curriculum.</p>
+<p>The Tokyo cohort meets in person for full-day Saturday sessions, working through neural networks, transformers, mechanistic interpretability, reinforcement learning, model evaluations and alignment science, and ends with a three-week research project. It is built for software engineers, ML practitioners and students who can’t commit to a full-time program.</p>
+<div class="strip-foot"><ul class="tags"><li>14 weeks, part-time</li><li>Saturdays, in person</li><li>Free (refundable bond)</li></ul><a class="btn amber" href="https://www.taraprogram.org/" target="_blank" rel="noopener">Learn more ↗</a></div>
+</div>
+</article>
+
+<article class="strip" id="fast">
+<div class="strip-img"><img src="assets/training/fast.svg" alt="" width="800" height="600"></div>
+<div class="strip-body">
+<p class="eye">Hands-on training</p>
+<h2>FAST Tokyo</h2>
+<p class="lede">FAST, the Frontier AI Security Training, is an intensive in-person program on securing advanced AI systems, developed by the Singapore AI Safety Hub (SASH).</p>
+<p>Its five-day technical track is for security engineers and ML practitioners, who work alongside peers from around the world in guided technical exercises on frontier models, AI agents and the systems around them.</p>
+<div class="strip-foot"><ul class="tags"><li>5 days</li><li>In person</li><li>Fully funded</li></ul><a class="btn amber" href="https://www.fast-training.ai/?track=technical&amp;location=japan" target="_blank" rel="noopener">Learn more ↗</a></div>
+</div>
+</article>
+
+
+</div>
+</div></section>
+</main><footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>

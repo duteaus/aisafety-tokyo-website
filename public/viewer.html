@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document · AI Safety 東京</title>
+<meta name="claude:search" content="A document viewer page that shows one of AI Safety Tokyo&#x27;s PDFs (invitations, background brief, press release) page by page, with a back link and a download button.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/header.css">
+<style>
+.dv{background:#2b2925;min-height:100vh;padding:calc(var(--hdr,64px) + 18px) 0 60px}
+.dv-bar{background:#201f1b;border-bottom:1px solid rgba(255,255,255,.08)}
+.dv-bar .wrap{display:flex;align-items:center;gap:16px;min-height:58px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.dv-back{color:#d9b77f;text-decoration:none;font-size:14px;white-space:nowrap}
+.dv-back:hover{color:#f3cfa6}
+.dv-title{flex:1;color:#f4eee5;font-size:16px;font-weight:500;min-width:160px}
+.dv-dl{white-space:nowrap}
+.dv-pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 16px 0}
+.dv-page{position:relative;width:min(100%,860px);aspect-ratio:210/297;background:#fbfaf7;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.dv-page canvas{position:absolute;inset:0;width:100%;height:100%}
+.dv-msg{color:#c9c1b4;text-align:center;padding:60px 20px;font-size:15px}
+.dv-msg a{color:#d9b77f}
+@media (max-width:600px){.dv-bar .wrap{gap:10px;min-height:0}.dv-title{font-size:14px;min-width:0}.dv .dv-dl{padding:8px 14px;font-size:13px}.dv-pages{padding:14px 10px 0;gap:12px}}
+</style>
+</head><body>
+<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Event</button><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html" class="on" aria-current="page">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
+<main class="dv">
+<div class="dv-bar"><div class="wrap">
+<a class="dv-back" id="dv-back" href="outreach.html">← Outreach</a>
+<div class="dv-title" id="dv-title">Document</div>
+<a class="btn amber dv-dl" id="dv-dl" href="#" download>Download PDF ↓</a>
+</div></div>
+<div class="dv-pages" id="dv-pages"><p class="dv-msg" id="dv-msg">Loading the document…</p></div>
+</main>
+<script type="module">
+import * as pdfjsLib from "./assets/pdfjs/pdf.min.js";
+pdfjsLib.GlobalWorkerOptions.workerSrc = "./assets/pdfjs/pdf.worker.min.js";
+const DOCS = {"academic": {"file": "assets/docs/AI-Safety-Tokyo-Academic-Partnership-Invitation.pdf", "title": "Academic Partnership Invitation", "back": "outreach.html#academic"}, "brief": {"file": "assets/docs/AI-Safety-Tokyo-Background-Brief.pdf", "title": "Background brief", "back": "outreach.html#government"}, "industry": {"file": "assets/docs/AI-Safety-Tokyo-Industry-Partnership-Invitation.pdf", "title": "Industry Partnership Invitation", "back": "outreach.html#private"}, "press": {"file": "assets/docs/AI-Safety-Tokyo-Press-Release.pdf", "title": "Press release", "back": "outreach.html#media"}};
+const box = document.getElementById("dv-pages"), msg = document.getElementById("dv-msg");
+let token = 0;
+async function show() {
+  const key = (location.hash || "").slice(1);
+  const d = DOCS[key] || DOCS.academic;
+  const my = ++token;
+  document.getElementById("dv-title").textContent = d.title;
+  document.title = d.title + " · AI Safety 東京";
+  const dl = document.getElementById("dv-dl"); dl.href = d.file; dl.setAttribute("download", d.file.split("/").pop());
+  document.getElementById("dv-back").href = d.back;
+  box.replaceChildren(msg); msg.textContent = "Loading the document…";
+  try {
+    const pdf = await pdfjsLib.getDocument({ url: d.file }).promise;
+    if (my !== token) return;
+    box.replaceChildren();
+    const slots = [];
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const div = document.createElement("div"); div.className = "dv-page"; div.dataset.n = i;
+      box.appendChild(div); slots.push(div);
+    }
+    const draw = async (div) => {
+      if (div.dataset.done) return; div.dataset.done = "1";
+      const page = await pdf.getPage(+div.dataset.n);
+      const base = page.getViewport({ scale: 1 });
+      div.style.aspectRatio = base.width + " / " + base.height;
+      const scale = (div.clientWidth * Math.min(window.devicePixelRatio || 1, 2.5)) / base.width;
+      const vp = page.getViewport({ scale });
+      const c = document.createElement("canvas"); c.width = Math.round(vp.width); c.height = Math.round(vp.height);
+      c.setAttribute("role", "img"); c.setAttribute("aria-label", d.title + ", page " + div.dataset.n);
+      div.appendChild(c);
+      await page.render({ canvasContext: c.getContext("2d"), viewport: vp }).promise;
+    };
+    const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) draw(e.target); }), { rootMargin: "800px 0px" });
+    slots.forEach(s => io.observe(s));
+  } catch (e) {
+    if (my !== token) return;
+    msg.innerHTML = 'The document could not be shown here. <a href="' + d.file + '" download>Download the PDF</a> instead.';
+    box.replaceChildren(msg);
+  }
+}
+window.addEventListener("hashchange", show);
+show();
+</script><footer class="foot"><svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#2e2c27" d="M0 80V58C90 54 170 50 250 52 330 54 380 44 450 40 520 36 560 46 620 44 680 42 720 34 770 30L812 12Q826 4 840 5 852 6 862 13L908 32C960 44 1030 50 1100 52 1150 53 1180 55 1200 56V80Z"/><path fill="#1c1b18" d="M0 80V68C120 64 260 66 400 63 520 61 640 66 760 64 900 62 1040 66 1200 64V80Z"/></svg><div class="wrap">
+<div class="fgrid">
+<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:someone@aisafety.tokyo">someone@aisafety.tokyo</a></p>
+</div>
+<div><h3>About</h3><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div><h3>Event</h3><ul><li><a href="benkyokai.html">Benkyokai</a></li><li><a href="pizza.html">AI Safety Pizza</a></li></ul></div><div><h3>Training</h3><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><div><h3>Outreach</h3><ul><li><a href="outreach.html#academic">Academic organizations</a></li><li><a href="outreach.html#government">Governmental organizations</a></li><li><a href="outreach.html#private">Private sector</a></li><li><a href="outreach.html#media">Media</a></li></ul></div><div><h3>Conference</h3><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div>
+</div>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/events.js"></script>
+</body></html>
