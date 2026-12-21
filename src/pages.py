@@ -236,8 +236,7 @@ TEAM_CSS = """
 .members{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 34px;list-style:none;padding:0;margin:40px 0 0}
 .members li{padding:15px 0;border-top:1px solid var(--line)}
 .members b{display:block;font-weight:500}
-.members a,.members span{color:var(--mute);font-size:14.5px;text-decoration:none;line-height:1.45;display:inline-block}
-.members a:hover{color:var(--accent);text-decoration:underline}
+.members span{color:var(--mute);font-size:14.5px;line-height:1.45;display:inline-block}
 """
 def team(ph):
     cards = ""
@@ -255,8 +254,7 @@ def team(ph):
 '''
     mem = ""
     for name, aff, url in MEMBERS:
-        a = f'<a href="{url}">{aff}</a>' if url else f"<span>{aff}</span>"
-        mem += f"<li><b>{name}</b>{a}</li>"
+        mem += f"<li><b>{name}</b><span>{aff}</span></li>"
     return ph("Who we are", "", "", "The people building AI Safety Tokyo.",
               "AI Safety Tokyo is a general incorporated association (一般社団法人) based in Tokyo. Our executive board brings together expertise in technical research, engineering, governance, and community building.") + f'''<main>
 <section class="sec"><div class="wrap">
