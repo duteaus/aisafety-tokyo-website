@@ -435,7 +435,7 @@ EVENTS_CSS = """
 .no-events{text-align:center;color:var(--mute);margin:0 auto 64px;max-width:52ch}
 .no-events[hidden]{display:none}
 .no-events a{color:var(--accent)}
-.event-card{display:grid;grid-template-columns:48% minmax(0,1fr);column-gap:clamp(32px,4vw,56px);margin-bottom:68px;scroll-margin-top:24px}
+.event-card{display:grid;grid-template-columns:min(calc(min(96vw,1342px) * .35),45%) minmax(0,1fr);column-gap:40px;margin-bottom:68px;scroll-margin-top:24px}
 @media (max-width:767px){.event-card{grid-template-columns:minmax(0,1fr);row-gap:25px;margin-bottom:90px}}
 .event-image{position:relative;display:block;align-self:start;aspect-ratio:1.5;background:#e4ded3}
 .event-image img{width:100%;height:100%;object-fit:cover}
@@ -654,7 +654,7 @@ PAGES["session.html"] = ("Monthly seminar session · AI Safety Tokyo", "A single
 INCUBATOR_FORM = ""  # Google Form link goes here
 TRAIN_CSS = """
 .strips{display:block}
-.strip{display:grid;grid-template-columns:48% minmax(0,1fr);column-gap:clamp(32px,4vw,56px);margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
+.strip{display:grid;grid-template-columns:min(calc(min(96vw,1342px) * .35),45%) minmax(0,1fr);column-gap:40px;margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
 .strip:last-child{margin-bottom:0}
 .strip-img{position:relative;align-self:start;aspect-ratio:1.5;background:#3b3935;overflow:hidden}
 .strip-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
