@@ -194,6 +194,7 @@ ADVISERS = [
 ]
 MEMBERS = [
     ("Eliezer Yudkowsky", "Machine Intelligence Research Institute, Senior Research Fellow", None),
+    ("André Röhm", "The University of Tokyo, Project Associate Professor", None),
     ("Kaitlan Melone", "Noeon Research, Operations and Talent Acquisition Liaison", "https://www.linkedin.com/in/kaitlan-melone-691704122/"),
     ("Shuto Araki", "Amazon Web Services, Solutions Architect II", "https://linkedin.com/in/shuto-araki/"),
     ("Domenic Denicola", "Google, Staff Software Engineer", "https://www.linkedin.com/in/domenicdenicola/"),
@@ -392,34 +393,34 @@ def _gcal(e, d, m):
     return 'https://www.google.com/calendar/render?' + _up.urlencode(q)
 
 EVENTS_CSS = """
-.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:clamp(100px,8.5vw,124px) 0 clamp(90px,9.5vw,140px)}
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:150px 0 clamp(150px,16vw,220px)}
 .ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
 .lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
 .lights i{position:absolute;border-radius:50%;background:#ffcf8f;filter:blur(1px);opacity:.12;animation:drift 18s ease-in-out infinite alternate}
 .lights i:nth-child(3n){background:#fff}
 .lights.paused i{animation-play-state:paused}
 @keyframes drift{to{transform:translate(20px,-80px);opacity:.3}}
-.ev-grid{display:grid;grid-template-columns:minmax(0,36%) minmax(0,58%);gap:6%;align-items:center}
+.ev-grid{display:grid;grid-template-columns:minmax(0,37%) minmax(0,58%);gap:5%;align-items:start}
 @media (max-width:860px){.ev-grid{grid-template-columns:minmax(0,1fr);gap:40px}.ev-copy{order:-1}.ev-intro{padding-top:124px}.cal{margin:0 auto;width:100%}}
-.cal{background:rgba(28,27,24,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(236,160,91,.25);border-radius:20px;padding:18px 20px 14px;max-width:420px}
-.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.cal-head h2{font-size:17px;margin:0;letter-spacing:0}
+.cal{background:rgba(28,27,24,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(236,160,91,.25);border-radius:20px;padding:24px 22px 18px;max-width:460px}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.cal-head h2{font-size:19px;margin:0;letter-spacing:0}
 .cal-head button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;font-size:24px;cursor:pointer}
 .cal-head button:hover{background:rgba(255,255,255,.1)}
 .cal table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:center;font-size:13px}
-.cal th{font-size:11px;font-weight:400;opacity:.6;height:30px}
-.cal td{height:40px}
-.cal td a,.cal td span{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;text-decoration:none}
+.cal th{font-size:11px;font-weight:400;opacity:.6;height:36px}
+.cal td{height:46px}
+.cal td a,.cal td span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;text-decoration:none}
 .cal td a{border:1px solid var(--amber);color:#fff;box-shadow:0 0 14px rgba(236,160,91,.45)}
 .cal td a:hover{background:var(--amber);color:#24221e}
 .cal td .today{background:rgba(255,255,255,.16)}
-.cal-note{font-size:12px;min-height:18px;text-align:center;margin:6px 0 0;color:rgba(241,236,228,.7);max-width:none}
-.ev-copy h1{font:400 clamp(28px,3.3vw,46px)/1.15 "DotGothic16",monospace;letter-spacing:.06em;margin-bottom:.6em;color:#ffb35c;text-shadow:0 0 6px rgba(255,160,70,.9),0 0 18px rgba(236,120,40,.6);-webkit-mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px;mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px}
-.ev-copy p{color:rgba(241,236,228,.88);font-size:clamp(15px,1.12vw,16.5px);line-height:1.6;max-width:60ch}
-.ev-copy p+p{margin-top:.75em}
+.cal-note{font-size:13px;min-height:20px;text-align:center;margin:8px 0 0;color:rgba(241,236,228,.7);max-width:none}
+.ev-copy h1{font:400 clamp(34px,4vw,52px)/1.15 "DotGothic16",monospace;letter-spacing:.06em;margin-bottom:.7em;color:#ffb35c;text-shadow:0 0 6px rgba(255,160,70,.9),0 0 18px rgba(236,120,40,.6);-webkit-mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px;mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px}
+.ev-copy p{color:rgba(241,236,228,.88);font-size:clamp(14.5px,1.1vw,16px);line-height:1.45;letter-spacing:.01em}
+.ev-copy p+p{margin-top:.9em}
 .ev-copy a{color:#fff}
-.ev-more{text-align:center;margin:clamp(36px,4vw,56px) auto 0;max-width:900px}
-.ev-more h2{font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:rgba(255,255,255,.92);margin:0 0 4px;letter-spacing:.01em}
+.ev-more{text-align:center;margin:64px auto 0;max-width:820px}
+.ev-more h2{font-size:clamp(20px,2vw,28px);line-height:1.3;color:#fff;margin-bottom:24px;letter-spacing:-.01em;text-wrap:balance}
 .ev-more a{color:var(--amber)}
 .pause{position:absolute;bottom:18px;right:22px;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:transparent;color:#fff;cursor:pointer;font-size:13px}
 .event-list{padding:clamp(70px,9vw,134px) 0 70px}
