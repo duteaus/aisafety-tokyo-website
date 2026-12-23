@@ -393,24 +393,25 @@ def _gcal(e, d, m):
     return 'https://www.google.com/calendar/render?' + _up.urlencode(q)
 
 EVENTS_CSS = """
-.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:150px 0 clamp(150px,16vw,220px)}
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:calc(100px + 9vw) 0 clamp(150px,13vw,200px)}
+.ev-intro>.wrap{max-width:1380px;padding:0 clamp(24px,4vw,64px)}
 .ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
 .lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
 .lights i{position:absolute;border-radius:50%;background:#ffcf8f;filter:blur(1px);opacity:.12;animation:drift 18s ease-in-out infinite alternate}
 .lights i:nth-child(3n){background:#fff}
 .lights.paused i{animation-play-state:paused}
 @keyframes drift{to{transform:translate(20px,-80px);opacity:.3}}
-.ev-grid{display:grid;grid-template-columns:minmax(0,37%) minmax(0,58%);gap:5%;align-items:start}
+.ev-grid{display:grid;grid-template-columns:minmax(0,31%) minmax(0,1fr);gap:6.5%;align-items:start}
 @media (max-width:860px){.ev-grid{grid-template-columns:minmax(0,1fr);gap:40px}.ev-copy{order:-1}.ev-intro{padding-top:124px}.cal{margin:0 auto;width:100%}}
-.cal{background:rgba(28,27,24,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(236,160,91,.25);border-radius:20px;padding:24px 22px 18px;max-width:460px}
+.cal{background:rgba(28,27,24,.38);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(236,160,91,.25);border-radius:20px;padding:26px 26px 20px}
 .cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
 .cal-head h2{font-size:19px;margin:0;letter-spacing:0}
 .cal-head button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;font-size:24px;cursor:pointer}
 .cal-head button:hover{background:rgba(255,255,255,.1)}
-.cal table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:center;font-size:13px}
-.cal th{font-size:11px;font-weight:400;opacity:.6;height:36px}
-.cal td{height:46px}
-.cal td a,.cal td span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;text-decoration:none}
+.cal table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:center;font-size:14px}
+.cal th{font-size:11.5px;font-weight:400;opacity:.6;height:40px}
+.cal td{height:52px}
+.cal td a,.cal td span{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;text-decoration:none}
 .cal td a{border:1px solid var(--amber);color:#fff;box-shadow:0 0 14px rgba(236,160,91,.45)}
 .cal td a:hover{background:var(--amber);color:#24221e}
 .cal td .today{background:rgba(255,255,255,.16)}
@@ -418,10 +419,11 @@ EVENTS_CSS = """
 .ev-copy h1{font:400 clamp(34px,4vw,52px)/1.15 "DotGothic16",monospace;letter-spacing:.06em;margin-bottom:.7em;color:#ffb35c;text-shadow:0 0 6px rgba(255,160,70,.9),0 0 18px rgba(236,120,40,.6);-webkit-mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px;mask:radial-gradient(circle,#000 1.25px,rgba(0,0,0,.18) 1.7px) 0 0/4px 4px}
 .ev-copy p{color:rgba(241,236,228,.88);font-size:clamp(14.5px,1.1vw,16px);line-height:1.45;letter-spacing:.01em}
 .ev-copy p+p{margin-top:.9em}
-.ev-copy a{color:#fff}
-.ev-more{text-align:center;margin:64px auto 0;max-width:820px}
-.ev-more h2{font-size:clamp(20px,2vw,28px);line-height:1.3;color:#fff;margin-bottom:24px;letter-spacing:-.01em;text-wrap:balance}
-.ev-more a{color:var(--amber)}
+.ev-copy a{color:#ffb35c}
+.ev-more{text-align:center;margin:clamp(80px,7.5vw,110px) auto 0;max-width:980px}
+.ev-more h2{font-size:clamp(22px,2.3vw,33px);line-height:1.2;color:#fff;margin-bottom:34px;letter-spacing:-.01em;text-wrap:balance}
+.ev-more h2:last-child{margin-bottom:0}
+.ev-more a{color:#ffb35c}
 .ev-intro a{text-decoration:none}
 .ev-intro a:hover,.ev-intro a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .pause{position:absolute;bottom:18px;right:22px;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:transparent;color:#fff;cursor:pointer;font-size:13px}
@@ -463,7 +465,7 @@ EVENTS_CSS = """
 
 def _intro(title_html, paras_html, note_html, cal_data):
     return f'''<main>
-<section class="ev-intro"><div class="lights" aria-hidden="true"></div>
+<section class="ev-intro">
 <div class="wrap">
 <div class="ev-grid">
 <div class="cal" aria-label="Event calendar" role="region">
@@ -475,7 +477,6 @@ def _intro(title_html, paras_html, note_html, cal_data):
 </div>
 <div class="ev-more">{note_html}</div>
 </div>
-<button class="pause" type="button" aria-label="Pause background animation">Ⅱ</button>
 </section>
 <script type="application/json" id="cal-data">{_json.dumps(cal_data, ensure_ascii=False)}</script>
 '''
@@ -538,8 +539,8 @@ def pizza(ph):
 {_cards(_PZ, "meetup.html")}</div></section>
 ''' + cta("Want to host or speak at a meetup?", "We’re always looking for speakers and venues in Tokyo. Get in touch and tell us what you’d like to share.") + "</main>\n"
 
-PAGES["benkyokai.html"] = ("Monthly seminar · AI Safety Tokyo", "AI Safety Tokyo's monthly seminar page: an event calendar over a dusk background with drifting city lights, and an archive of past seminar topics with images and dates.", EVENTS_CSS, "benkyokai", "events", benkyokai)
-PAGES["pizza.html"] = ("AI Safety Meetups · AI Safety Tokyo", "AI Safety Tokyo's evening meetup page with an event calendar over a dusk background with drifting city lights.", EVENTS_CSS, "pizza", "events", pizza)
+PAGES["benkyokai.html"] = ("Monthly seminar · AI Safety Tokyo", "AI Safety Tokyo's monthly seminar page: an event calendar over a dusk background, and an archive of past seminar topics with images and dates.", EVENTS_CSS, "benkyokai", "events", benkyokai)
+PAGES["pizza.html"] = ("AI Safety Meetups · AI Safety Tokyo", "AI Safety Tokyo's evening meetup page with an event calendar over a dusk background.", EVENTS_CSS, "pizza", "events", pizza)
 
 
 # ---------------------------------------------------------------- AI SAFETY PIZZA events (newest first)
