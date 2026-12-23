@@ -424,8 +424,8 @@ EVENTS_CSS = """
 .ev-top{display:flex;flex-direction:column;min-height:calc(100svh - var(--pt) - 16px)}
 .ev-top .ev-more{margin-top:auto;padding-top:clamp(34px,5svh,80px)}
 .ev-join .ev-more{margin-top:clamp(80px,11svh,130px)}
-.ev-more h2{font-size:clamp(24px,2.6vw,38px);font-weight:400;line-height:1.25;color:#f7f3ec;margin:0;letter-spacing:-.01em;text-wrap:balance}
-.ev-more a{color:#ffb35c}
+.ev-more h2{font-size:clamp(24px,2.6vw,38px);font-weight:300;line-height:1.25;color:rgba(245,242,236,.94);margin:0;letter-spacing:-.015em;text-wrap:balance}
+.ev-more a{color:#eaa877}
 .ev-intro a{text-decoration:none}
 .ev-intro a:hover,.ev-intro a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .pause{position:absolute;bottom:18px;right:22px;width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:transparent;color:#fff;cursor:pointer;font-size:13px}
