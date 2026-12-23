@@ -1,0 +1,9 @@
+/* The site's main font, set in one place.
+   To switch to Halyard from Adobe Fonts, follow "Changing the font" in HANDOVER.md:
+   replace the @import line with your Adobe Fonts line, and change --brand-font. */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap");
+:root{--brand-font:"DM Sans"}
+
+/* Optional, after switching to Halyard: the old aisafety.tokyo homepage used the Light weight.
+   Remove the two slashes-and-stars around the next line to turn it on. */
+/* .home-content h1,.home-description p,.pill,footer h2,footer p,.site-header{font-weight:300} */

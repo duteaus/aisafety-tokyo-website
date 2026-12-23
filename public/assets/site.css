@@ -4,8 +4,8 @@
 --paper:light-dark(#eeebe5,#1c1b18);--paper2:light-dark(#e4ded3,#23211d);--card:light-dark(#f8f6f1,#272520);
 --ink:light-dark(#211f1b,#ece6dc);--mute:light-dark(#5b564c,#b2aa9b);--line:light-dark(#cec6b7,#3a3630);
 --accent:light-dark(#a3502a,#eca05b);--amber:#eca05b;--ember:#c96a3c;--night:#24221e;
---sans:"DM Sans","Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
---jp:"DM Sans","Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN",sans-serif}
+--sans:var(--brand-font),"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+--jp:var(--brand-font),"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN",sans-serif}
 :root[data-theme]{color-scheme:light}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
