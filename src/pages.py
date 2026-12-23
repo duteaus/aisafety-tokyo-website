@@ -1,5 +1,5 @@
 """Page bodies. Text is the existing content from aisafety-tokyo-demo.vercel.app, reorganized into the new About section."""
-EMAIL = "someone@aisafety.tokyo"
+EMAIL = "contact@aisafety.tokyo"
 
 def cta(h2, p, btn="Get in touch", href=f"mailto:{EMAIL}", show_mail=True):
     mail = f'<span class="mail">{EMAIL}</span>' if show_mail else ""
@@ -183,7 +183,7 @@ BOARD = [
      "Educator, book publisher, and podcaster with over a decade of community building and science education. Van develops academic partnerships, publishes foundational AI texts, and connects AI Safety Tokyo with AI safety networks across Asia.",
      "https://www.linkedin.com/in/van-nguyen-14914a26/"),
     ("Blaine William Rogers", "BR", "Founder, Director", "Research Communications Officer, Noeon Research",
-     "Blaine founded AI Safety 東京 in January 2023. At Noeon Research he works as Research Communications Officer, and at AI Safety Tokyo he leads its annual conference, which brings Japan-based researchers together with leading AI safety groups from abroad.",
+     "Blaine founded AI Safety Tokyo in January 2023. At Noeon Research he works as Research Communications Officer, and at AI Safety Tokyo he leads its annual conference, which brings Japan-based researchers together with leading AI safety groups from abroad.",
      None),
 ]
 ADVISERS = [
@@ -301,20 +301,20 @@ STORY_CSS = """
 """
 def story(ph):
     return ph("Founding story", "", "", "We’re a thriving advocacy group for AI safety in Japan.",
-              "AI Safety 東京 was founded in January 2023 and is headquartered in Shibuya.") + '''<main>
+              "AI Safety Tokyo was founded in January 2023 and is headquartered in Shibuya.") + '''<main>
 <section class="sec"><div class="wrap">
 <p class="eye">How it began</p>
 <div class="two">
-<h2>A monthly 勉強会 that grew into a community.</h2>
+<h2>A monthly study group that grew into a community.</h2>
 <div>
 <p class="big-lead">Our mission is to get academics, students and professionals in Japan thinking about and working in AI safety, whether through technical alignment research, developing good policies for AI governance, or otherwise.</p>
-<p>Our central activity is a monthly seminar series / reading group / <span lang="ja">勉強会</span>, keeping our attendees’ fingers on the pulse of the AI safety literature.</p>
+<p>Our central activity is a monthly study group, a seminar series and reading group in one, keeping our attendees’ fingers on the pulse of the AI safety literature.</p>
 </div>
 </div>
 <div class="facts">
 <div><b>January 2023</b><span>Founded</span></div>
 <div><b>Shibuya</b><span>Headquarters</span></div>
-<div><b lang="ja">勉強会</b><span>Monthly seminar series at the core</span></div>
+<div><b>Monthly study group</b><span>Seminar series at the core</span></div>
 </div>
 </div></section>
 
@@ -322,7 +322,7 @@ def story(ph):
 <p class="eye">Milestones</p>
 <h2>From a reading group to a national bridge.</h2>
 <ol class="tl">
-<li><b>2023</b><p><small>January</small>AI Safety 東京 is founded in Shibuya and begins its monthly seminar series.</p></li>
+<li><b>2023</b><p><small>January</small>AI Safety Tokyo is founded in Shibuya and begins its monthly seminar series.</p></li>
 <li><b>2024</b><p><small>Conference</small>Co-organizes TAIS 2024 with Noeon Research, connecting Japan-based researchers with leading groups abroad.</p></li>
 <li><b>2025</b><p><small>Conference</small>Co-organizes TAIS 2025 with Noeon Research.</p></li>
 <li><b>2026</b><p><small>Diplomacy</small>Co-organizes the International AI Safety Report Briefing and Panel Discussion with British Embassy Tokyo and the UK AI Security Institute.</p></li>
@@ -332,7 +332,7 @@ def story(ph):
 <section class="sec"><div class="wrap">
 <p class="eye">Who we work with</p>
 <h2>Building the field together.</h2>
-<p class="big-lead">AI Safety 東京 works alongside other groups like AI Alignment Network and Effective Altruism Japan to create a world where AI is safe, robust, and aligned by default.</p>
+<p class="big-lead">AI Safety Tokyo works alongside other groups like AI Alignment Network and Effective Altruism Japan to create a world where AI is safe, robust, and aligned by default.</p>
 <div class="allies">
 <a class="ally" href="https://aialign.net/"><b>AI Alignment Network</b><span>aialign.net</span></a>
 <a class="ally" href="https://eajapan.org/"><b>Effective Altruism Japan</b><span>eajapan.org</span></a>
@@ -355,27 +355,27 @@ def conference_2027(ph):
               '<div class="soon-links"><a class="btn" href="mission.html">Our mission</a><a class="btn ghost" href="past-conferences.html">Past conferences</a></div>') + "<main></main>\n"
 
 PAGES = {
-    "index.html": ("AI Safety 東京", "Homepage of AI Safety Tokyo, a community in Japan for AI safety learning and connection. A full-screen photo of Mount Fuji and the Tokyo skyline at dusk with a Japanese welcome and a Learn More button.", HOME_CSS, "home", None, home),
-    "mission.html": ("Our mission · AI Safety 東京", "AI Safety Tokyo's mission page: context, the talent gap, theory of change, two pillars of work and a roadmap. Dusk-toned bands, a Fuji skyline header and a station-style roadmap.", MISSION_CSS, "mission", "about", mission),
-    "team.html": ("Who we are · AI Safety 東京", "AI Safety Tokyo's team page with the executive board and a directory of members and honoured guests, in a dusk palette with sunset-gradient avatars.", TEAM_CSS, "team", "about", team),
-    "story.html": ("Founding story · AI Safety 東京", "AI Safety Tokyo's founding story: founded in Shibuya in 2023 around a monthly study group, with a milestone timeline and partner organizations.", STORY_CSS, "story", "about", story),
-    "conference-2027.html": ("2027 Tokyo Conference · AI Safety 東京", "Placeholder page for AI Safety Tokyo's 2027 Tokyo Conference: details to be announced, with links to the mission page and past conferences.", SOON_CSS, "conference", "conference-2027", conference_2027),
-    "soon.html": ("Coming soon · AI Safety 東京", "Placeholder page for sections of the AI Safety Tokyo site still being built, with links back to the mission page.", SOON_CSS, "soon", None, soon),
+    "index.html": ("AI Safety Tokyo", "Homepage of AI Safety Tokyo, a community in Japan for AI safety learning and connection. A full-screen photo of Mount Fuji and the Tokyo skyline at dusk with a Japanese welcome and a Learn More button.", HOME_CSS, "home", None, home),
+    "mission.html": ("Our mission · AI Safety Tokyo", "AI Safety Tokyo's mission page: context, the talent gap, theory of change, two pillars of work and a roadmap. Dusk-toned bands, a Fuji skyline header and a station-style roadmap.", MISSION_CSS, "mission", "about", mission),
+    "team.html": ("Who we are · AI Safety Tokyo", "AI Safety Tokyo's team page with the executive board and a directory of members and honoured guests, in a dusk palette with sunset-gradient avatars.", TEAM_CSS, "team", "about", team),
+    "story.html": ("Founding story · AI Safety Tokyo", "AI Safety Tokyo's founding story: founded in Shibuya in 2023 around a monthly study group, with a milestone timeline and partner organizations.", STORY_CSS, "story", "about", story),
+    "conference-2027.html": ("2027 Tokyo Conference · AI Safety Tokyo", "Placeholder page for AI Safety Tokyo's 2027 Tokyo Conference: details to be announced, with links to the mission page and past conferences.", SOON_CSS, "conference", "conference-2027", conference_2027),
+    "soon.html": ("Coming soon · AI Safety Tokyo", "Placeholder page for sections of the AI Safety Tokyo site still being built, with links back to the mission page.", SOON_CSS, "soon", None, soon),
 }
 
 
 def home_page(fonts, search, hdr):
     """The original homepage, cloned. Only the tabs changed, and Learn More now opens Our mission."""
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Safety 東京</title>
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Safety Tokyo</title>
 <meta name="claude:search" content="{search}">
 {fonts}
 <link rel="stylesheet" href="assets/home.css"><link rel="stylesheet" href="assets/header.css"></head>
-<body class="home"><a class="skip" href="#page">Skip to Content</a>{hdr}<main id="page"><section class="home-hero"><img class="hero-image" src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset" fetchpriority="high"><div class="hero-shade"></div><div class="home-content"><h1 lang="ja">ようこそ</h1><div class="home-description"><p>Artificial intelligence is here, and it’s changing our world. Let’s make sure we get it right.</p></div><a class="pill" href="mission.html">Learn More</a></div></section></main><footer><h2>AI Safety 東京</h2><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p></footer>
+<body class="home"><a class="skip" href="#page">Skip to Content</a>{hdr}<main id="page"><section class="home-hero"><img class="hero-image" src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset" fetchpriority="high"><div class="hero-shade"></div><div class="home-content"><h1 lang="ja">ようこそ</h1><div class="home-description"><p>Artificial intelligence is here, and it’s changing our world. Let’s make sure we get it right.</p></div><a class="pill" href="mission.html">Learn More</a></div></section></main><footer><h2>AI Safety Tokyo</h2><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p></footer>
 <script src="assets/site.js"></script></body></html>
 '''
 
 
-# ---------------------------------------------------------------- EVENTS (Benkyokai, AI Safety Pizza)
+# ---------------------------------------------------------------- EVENTS (Benkyokai, AI Safety Meetups)
 import json as _json, html as _html, re as _re, datetime as _dt, urllib.parse as _up
 _EV = _json.load(open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'data', 'events.json'), encoding='utf-8'))
 _MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -494,8 +494,9 @@ def benkyokai(ph):
 '''
     title = '<h1 lang="ja">勉強会しませんか</h1>'
     paras = ('<p>We meet once a month to discuss a safety-related topic; a paper hot off the presses or a recent advance in policy. Our discussions are pitched at an interested technical layperson. We don’t assume any domain knowledge—our members have diverse academic backgrounds that span computer science, mathematics, physics, law, and philosophy. Our meetings feel like university seminars for the intro-to-safety course that your university doesn’t offer yet.</p>'
-             f'<p>If you’re interested in joining the benkyoukai, please email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
-    note = f'<h2>Scroll down to see a list of topics we have covered recently.</h2><h2>If you’re interested in joining the benkyoukai, please email <a href="mailto:{EMAIL}">{EMAIL}</a></h2>'
+             f'<p>If you’re interested in joining the monthly study group, please email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>'
+             '<p>See upcoming sessions and <a href="https://luma.com/aisafety.tokyo">subscribe on Luma</a>.</p>')
+    note = f'<h2>Scroll down to see a list of topics we have covered recently.</h2><h2>If you’re interested in joining the monthly study group, please email <a href="mailto:{EMAIL}">{EMAIL}</a></h2>'
     yrs = {}
     for e in _EV:
         y = _parse(e)[0].year
@@ -504,7 +505,7 @@ def benkyokai(ph):
     return _intro(title, paras, note, cal) + f'''<section class="event-list" aria-label="Study group events"><div class="wrap">
 <div class="year-filter" role="group" aria-label="Show sessions by year">{ybtn}</div>
 {out}</div></section>
-''' + cta("Join the next benkyoukai", "Sessions are in English and open to anyone curious about AI safety — no background required.") + "</main>\n"
+''' + cta("Join the next monthly study group", "Sessions are in English and open to anyone curious about AI safety — no background required.") + "</main>\n"
 
 def _cards(evs, page):
     out = ""
@@ -522,21 +523,21 @@ def _cards(evs, page):
 
 def pizza(ph):
     cal = [{'date': _parse(e)[0].isoformat(), 'title': _html.unescape(e['t']), 'id': e['slug']} for e in _PZ]
-    title = '<h1>AI Safety Pizza</h1>'
-    paras = ('<p>Evening meetups for anyone curious about AI safety — curated talks, structured networking, and pizza.</p>'
+    title = '<h1>AI Safety Meetups</h1>'
+    paras = ('<p>Evening meetups for anyone curious about AI safety — short talks, food and drinks, and time to meet people.</p>'
              '<p>Come to meet researchers, engineers, policymakers and students working on AI safety in Tokyo. No background required.</p>'
              f'<p>To hear about the next meetup, please email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>')
     note = f'<h2>Scroll down to see our meetups.</h2><h2>If you’re interested in joining, please email <a href="mailto:{EMAIL}">{EMAIL}</a></h2>'
     years = sorted({2027} | {_parse(e)[0].year for e in _PZ}, reverse=True)
     ybtn = '<span class="sep" aria-hidden="true">|</span>'.join(f'<button type="button" data-year="{y}" aria-pressed="false">{y}</button>' for y in years)
-    return _intro(title, paras, note, cal) + f'''<section class="event-list" aria-label="AI Safety Pizza events"><div class="wrap">
+    return _intro(title, paras, note, cal) + f'''<section class="event-list" aria-label="AI Safety Meetups events"><div class="wrap">
 <div class="year-filter" role="group" aria-label="Show meetups by year">{ybtn}</div>
 <p class="no-events" hidden>No meetups scheduled for this year yet — check back soon, or email <a href="mailto:{EMAIL}">{EMAIL}</a> to hear about the next one.</p>
 {_cards(_PZ, "meetup.html")}</div></section>
 ''' + cta("Want to host or speak at a meetup?", "We’re always looking for speakers and venues in Tokyo. Get in touch and tell us what you’d like to share.") + "</main>\n"
 
-PAGES["benkyokai.html"] = ("Benkyokai · AI Safety 東京", "AI Safety Tokyo's monthly study group page: an event calendar over a dusk background with drifting city lights, and an archive of past seminar topics with images and dates.", EVENTS_CSS, "benkyokai", "events", benkyokai)
-PAGES["pizza.html"] = ("AI Safety Pizza · AI Safety 東京", "AI Safety Tokyo's evening meetup page with an event calendar over a dusk background with drifting city lights.", EVENTS_CSS, "pizza", "events", pizza)
+PAGES["benkyokai.html"] = ("Monthly study group · AI Safety Tokyo", "AI Safety Tokyo's monthly study group page: an event calendar over a dusk background with drifting city lights, and an archive of past seminar topics with images and dates.", EVENTS_CSS, "benkyokai", "events", benkyokai)
+PAGES["pizza.html"] = ("AI Safety Meetups · AI Safety Tokyo", "AI Safety Tokyo's evening meetup page with an event calendar over a dusk background with drifting city lights.", EVENTS_CSS, "pizza", "events", pizza)
 
 
 # ---------------------------------------------------------------- AI SAFETY PIZZA events (newest first)
@@ -630,7 +631,7 @@ def _detail(evs, page, back_href, label):
     let hit = null;
     all.forEach(a => {{ const on = a.id === id; a.hidden = !on; if (on) hit = a; }});
     if (!hit) {{ location.replace('{back_href}'); return; }}
-    document.title = hit.dataset.title + ' · AI Safety 東京';
+    document.title = hit.dataset.title + ' · AI Safety Tokyo';
     window.scrollTo(0, 0);
   }};
   addEventListener('hashchange', show);
@@ -639,13 +640,13 @@ def _detail(evs, page, back_href, label):
 '''
 
 def session(ph):
-    return _detail(_EV, "session.html", "benkyokai.html", "Benkyokai · 勉強会")
+    return _detail(_EV, "session.html", "benkyokai.html", "Monthly study group")
 
 def meetup(ph):
-    return _detail(_PZ, "meetup.html", "pizza.html", "AI Safety Pizza")
+    return _detail(_PZ, "meetup.html", "pizza.html", "AI Safety Meetups")
 
-PAGES["meetup.html"] = ("AI Safety Pizza event · AI Safety 東京", "A single AI Safety Tokyo evening meetup: title, date, time and place beside the full description, with links to other meetups, under a dusk photo of Mount Fuji.", SESSION_CSS, "pizza", "events", meetup)
-PAGES["session.html"] = ("Benkyokai session · AI Safety 東京", "A single AI Safety Tokyo study group session: title, date, time and place beside the full write-up, with links to the previous and next sessions, under a dusk photo of Mount Fuji.", SESSION_CSS, "benkyokai", "events", session)
+PAGES["meetup.html"] = ("AI Safety Meetups event · AI Safety Tokyo", "A single AI Safety Tokyo evening meetup: title, date, time and place beside the full description, with links to other meetups, under a dusk photo of Mount Fuji.", SESSION_CSS, "pizza", "events", meetup)
+PAGES["session.html"] = ("Monthly study group session · AI Safety Tokyo", "A single AI Safety Tokyo study group session: title, date, time and place beside the full write-up, with links to the previous and next sessions, under a dusk photo of Mount Fuji.", SESSION_CSS, "benkyokai", "events", session)
 
 # ---------------------------------------------------------------- TRAINING: Technical AI safety
 INCUBATOR_FORM = ""  # Google Form link goes here
@@ -714,7 +715,7 @@ def technical(ph):
 </div></section>
 </main>'''
 
-PAGES["technical.html"] = ("Technical AI safety · AI Safety 東京", "AI Safety Tokyo's technical training page: TARA Tokyo, FAST Tokyo and the Incubator Program, each shown as a strip with a dusk-themed illustration, a description and a link.", TRAIN_CSS, "technical", "capacity", technical)
+PAGES["technical.html"] = ("Technical AI safety · AI Safety Tokyo", "AI Safety Tokyo's technical training page: TARA Tokyo, FAST Tokyo and the Incubator Program, each shown as a strip with a dusk-themed illustration, a description and a link.", TRAIN_CSS, "technical", "capacity", technical)
 
 # ---------------------------------------------------------------- TRAINING: AI governance
 def governance(ph):
@@ -739,7 +740,7 @@ def governance(ph):
 </div></section>
 </main>'''
 
-PAGES["governance.html"] = ("AI governance · AI Safety 東京", "AI Safety Tokyo's AI governance training page: a dusk header with the programme description and a single coming-soon strip with a balance-scale illustration and a contact button.", TRAIN_CSS, "governance", "capacity", governance)
+PAGES["governance.html"] = ("AI governance · AI Safety Tokyo", "AI Safety Tokyo's AI governance training page: a dusk header with the programme description and a single coming-soon strip with a balance-scale illustration and a contact button.", TRAIN_CSS, "governance", "capacity", governance)
 
 
 # ---------------------------------------------------------------- TRAINING: Incubator program
@@ -783,7 +784,7 @@ def incubator(ph):
 </div></section>
 </main>'''
 
-PAGES["incubator.html"] = ("Incubator program · AI Safety 東京", "AI Safety Tokyo's incubator program page: a dusk header with the programme description and one strip with a seedling illustration, a description and a button to express interest.", TRAIN_CSS, "incubator", "capacity", incubator)
+PAGES["incubator.html"] = ("Incubator program · AI Safety Tokyo", "AI Safety Tokyo's incubator program page: a dusk header with the programme description and one strip with a seedling illustration, a description and a button to express interest.", TRAIN_CSS, "incubator", "capacity", incubator)
 
 # ---------------------------------------------------------------- OUTREACH
 DRIVE_IDS = {"AI-Safety-Tokyo-Academic-Partnership-Invitation.pdf": "1XKOR18b-KRT2HEX84t3OdEnf59orD5tY", "AI-Safety-Tokyo-Background-Brief.pdf": "1s9Fw26ZWhHFm19G2mW7tg_9OI1gv7_9X", "AI-Safety-Tokyo-Industry-Partnership-Invitation.pdf": "1dUSvVmMdexmODW2yh1GgEZhZKzpxiqbI", "AI-Safety-Tokyo-Press-Release.pdf": "1j7w7ul9GZ5vBkmydDLwgzhwIMFA0tjzW"}
@@ -843,7 +844,7 @@ def outreach(ph):
 </div></section>
 </main>'''
 
-PAGES["outreach.html"] = ("Outreach · AI Safety 東京", "AI Safety Tokyo's outreach page: four strips for academic organizations, governmental organizations, the private sector and media, each with a photo or illustration, a description and a downloadable one-page PDF.", TRAIN_CSS, "outreach", None, outreach)
+PAGES["outreach.html"] = ("Outreach · AI Safety Tokyo", "AI Safety Tokyo's outreach page: four strips for academic organizations, governmental organizations, the private sector and media, each with a photo or illustration, a description and a downloadable one-page PDF.", TRAIN_CSS, "outreach", None, outreach)
 
 # ---------------------------------------------------------------- DOCUMENT VIEWER
 VIEWER_CSS = """
@@ -889,7 +890,7 @@ async function show() {
   const d = DOCS[key] || DOCS.academic;
   const my = ++token;
   document.getElementById("dv-title").textContent = d.title;
-  document.title = d.title + " · AI Safety 東京";
+  document.title = d.title + " · AI Safety Tokyo";
   const dl = document.getElementById("dv-dl"); dl.href = d.file; dl.setAttribute("download", d.file.split("/").pop());
   document.getElementById("dv-back").href = d.back;
   box.replaceChildren(msg); msg.textContent = "Loading the document…";
@@ -926,7 +927,7 @@ window.addEventListener("hashchange", show);
 show();
 </script>'''
 
-PAGES["viewer.html"] = ("Document · AI Safety 東京", "A document viewer page that shows one of AI Safety Tokyo's PDFs (invitations, background brief, press release) page by page, with a back link and a download button.", VIEWER_CSS, "outreach", None, viewer)
+PAGES["viewer.html"] = ("Document · AI Safety Tokyo", "A document viewer page that shows one of AI Safety Tokyo's PDFs (invitations, background brief, press release) page by page, with a back link and a download button.", VIEWER_CSS, "outreach", None, viewer)
 
 # ---------------------------------------------------------------- PAST CONFERENCES
 CONF_CSS = TRAIN_CSS + """
@@ -1010,4 +1011,4 @@ def past_conferences(ph):
 </main>
 {GAL_JS}'''
 
-PAGES["past-conferences.html"] = ("Past conferences · AI Safety 東京", "AI Safety Tokyo's past conferences page: TAIS 2025 and TAIS 2024, each as a strip with a picture, description, figures and links, followed by a small photo gallery from TAIS 2024.", CONF_CSS, "conference", "past-conferences", past_conferences)
+PAGES["past-conferences.html"] = ("Past conferences · AI Safety Tokyo", "AI Safety Tokyo's past conferences page: TAIS 2025 and TAIS 2024, each as a strip with a picture, description, figures and links, followed by a small photo gallery from TAIS 2024.", CONF_CSS, "conference", "past-conferences", past_conferences)

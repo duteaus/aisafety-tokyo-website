@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Builds the AI Safety 東京 pages from one shared header/footer so every page stays consistent."""
+"""Builds the AI Safety Tokyo pages from one shared header/footer so every page stays consistent."""
 import os, html
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "public")
-EMAIL = "someone@aisafety.tokyo"
+OUT = os.environ.get("AIST_OUT") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "public")
+EMAIL = "contact@aisafety.tokyo"
 
 # Footer links for top-level pages that have sections instead of a dropdown
 FOOT_SUB = {"outreach": [("academic", "Academic organizations", "outreach.html#academic"), ("government", "Governmental organizations", "outreach.html#government"), ("private", "Private sector", "outreach.html#private"), ("media", "Media", "outreach.html#media")]}
@@ -10,7 +10,7 @@ FOOT_SUB = {"outreach": [("academic", "Academic organizations", "outreach.html#a
 # Navigation, from the "Website" sheet of the plan
 NAV = [
     ("about", "About", None, [("mission", "Our mission", "mission.html"), ("team", "Who we are", "team.html"), ("story", "Founding story", "story.html")]),
-    ("events", "Event", None, [("benkyokai", "Benkyokai", "benkyokai.html"), ("pizza", "AI Safety Pizza", "pizza.html")]),
+    ("events", "Event", None, [("benkyokai", "Monthly study group", "benkyokai.html"), ("pizza", "AI Safety Meetups", "pizza.html")]),
     ("capacity", "Training", None, [("technical", "Technical AI safety", "technical.html"), ("governance", "AI governance", "governance.html"), ("incubator", "Incubator program", "incubator.html")]),
     ("outreach", "Outreach", "outreach.html", None),
     ("conference", "Conference", None, [("conference-2027", "2027 Tokyo Conference", "conference-2027.html"), ("past-conferences", "Past conferences", "past-conferences.html")]),
@@ -40,7 +40,7 @@ def header(active, parent=None):
         else:
             on = ' class="on" aria-current="page"' if key == active else ""
             items.append(f'<a href="{href}"{on}>{label}</a>')
-    return f'''<header class="site-header"><a class="brand" href="index.html">AI Safety 東京</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation">{"".join(items)}</nav></header>
+    return f'''<header class="site-header"><a class="brand" href="index.html">AI Safety Tokyo</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation">{"".join(items)}</nav></header>
 '''
 
 RIDGE = ('<svg class="ridge" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">'
@@ -55,7 +55,7 @@ def footer():
             cols.append(f'<div><h3>{label}</h3><ul>' + "".join(f'<li><a href="{h}">{l}</a></li>' for _, l, h in sub) + "</ul></div>")
     return f'''<footer class="foot">{RIDGE}<div class="wrap">
 <div class="fgrid">
-<div><h2>AI Safety 東京</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+<div><h2>AI Safety Tokyo</h2><p>Learn. Connect.<br><span class="nw">AI safety from Japan.</span></p><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div>
 {"".join(cols)}
 </div>
