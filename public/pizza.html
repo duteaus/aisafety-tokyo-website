@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/header.css">
 <style>
-.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:clamp(96px,15svh,230px) 0 clamp(150px,13vw,200px)}
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;--pt:clamp(96px,15svh,230px);padding:var(--pt) 0 clamp(150px,13vw,200px)}
 .ev-intro>.wrap{max-width:1380px;padding:0 clamp(24px,4vw,64px)}
 .ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
 .lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
@@ -33,9 +33,11 @@
 .ev-copy p{color:rgba(241,236,228,.88);font-size:clamp(14.5px,1.1vw,16px);line-height:1.45;letter-spacing:.01em}
 .ev-copy p+p{margin-top:.9em}
 .ev-copy a{color:#ffb35c}
-.ev-more{text-align:center;margin:clamp(34px,6.5svh,110px) auto 0;max-width:980px}
-.ev-more h2{font-size:clamp(22px,2.3vw,33px);line-height:1.2;color:#fff;margin-bottom:34px;letter-spacing:-.01em;text-wrap:balance}
-.ev-more h2:last-child{margin-bottom:0}
+.ev-more{text-align:center;margin:0 auto;max-width:980px}
+.ev-top{display:flex;flex-direction:column;min-height:calc(100svh - var(--pt) - 40px)}
+.ev-top .ev-more{margin-top:auto;padding-top:clamp(34px,5svh,80px)}
+.ev-join .ev-more{margin-top:clamp(80px,11svh,130px)}
+.ev-more h2{font-size:clamp(22px,2.3vw,33px);line-height:1.2;color:#fff;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .ev-more a{color:#ffb35c}
 .ev-intro a{text-decoration:none}
 .ev-intro a:hover,.ev-intro a:focus-visible{text-decoration:underline;text-underline-offset:3px}
@@ -79,7 +81,7 @@
 <header class="site-header"><a class="brand" href="index.html">AI Safety Tokyo</a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button><nav id="navigation" aria-label="Main navigation"><div class="nd"><button type="button" aria-haspopup="true">About</button><ul><li><a href="mission.html">Our mission</a></li><li><a href="team.html">Who we are</a></li><li><a href="story.html">Founding story</a></li></ul></div><div class="nd"><button type="button" class="on" aria-haspopup="true">Events</button><ul><li><a href="benkyokai.html">Monthly seminar</a></li><li><a href="pizza.html" aria-current=page>AI Safety Meetups</a></li></ul></div><div class="nd"><button type="button" aria-haspopup="true">Training</button><ul><li><a href="technical.html">Technical AI safety</a></li><li><a href="governance.html">AI governance</a></li><li><a href="incubator.html">Incubator program</a></li></ul></div><a href="outreach.html">Outreach</a><div class="nd"><button type="button" aria-haspopup="true">Conference</button><ul><li><a href="conference-2027.html">2027 Tokyo Conference</a></li><li><a href="past-conferences.html">Past conferences</a></li></ul></div></nav></header>
 <main>
 <section class="ev-intro">
-<div class="wrap">
+<div class="wrap ev-top">
 <div class="ev-grid">
 <div class="cal" aria-label="Event calendar" role="region">
 <div class="cal-head"><button type="button" data-m="-1" aria-label="Previous month">‹</button><h2 id="cal-month"></h2><button type="button" data-m="1" aria-label="Next month">›</button></div>
@@ -88,8 +90,9 @@
 </div>
 <div class="ev-copy"><h1>AI Safety Meetups</h1><p>Evening meetups for anyone curious about AI safety — short talks, food and drinks, and time to meet people.</p><p>Come to meet researchers, engineers, policymakers and students working on AI safety in Tokyo. No background required.</p><p>To hear about the next meetup, please email <a href="mailto:contact@aisafety.tokyo">contact@aisafety.tokyo</a>.</p></div>
 </div>
-<div class="ev-more"><h2>Scroll down to see our meetups.</h2><h2>If you’re interested in joining, please email <a href="mailto:contact@aisafety.tokyo">contact@aisafety.tokyo</a></h2></div>
+<div class="ev-more"><h2>Scroll down to see our meetups.</h2></div>
 </div>
+<div class="wrap ev-join"><div class="ev-more"><h2>If you’re interested in joining, please email <a href="mailto:contact@aisafety.tokyo">contact@aisafety.tokyo</a></h2></div></div>
 </section>
 <script type="application/json" id="cal-data">[{"date": "2026-12-17", "title": "AI Security & Governance Roundtable: Perspectives from Singapore and Tokyo", "id": "ai-security-governance-roundtable"}]</script>
 <section class="event-list" aria-label="AI Safety Meetups events"><div class="wrap">

@@ -393,7 +393,7 @@ def _gcal(e, d, m):
     return 'https://www.google.com/calendar/render?' + _up.urlencode(q)
 
 EVENTS_CSS = """
-.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;padding:clamp(96px,15svh,230px) 0 clamp(150px,13vw,200px)}
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;--pt:clamp(96px,15svh,230px);padding:var(--pt) 0 clamp(150px,13vw,200px)}
 .ev-intro>.wrap{max-width:1380px;padding:0 clamp(24px,4vw,64px)}
 .ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
 .lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
@@ -420,9 +420,11 @@ EVENTS_CSS = """
 .ev-copy p{color:rgba(241,236,228,.88);font-size:clamp(14.5px,1.1vw,16px);line-height:1.45;letter-spacing:.01em}
 .ev-copy p+p{margin-top:.9em}
 .ev-copy a{color:#ffb35c}
-.ev-more{text-align:center;margin:clamp(34px,6.5svh,110px) auto 0;max-width:980px}
-.ev-more h2{font-size:clamp(22px,2.3vw,33px);line-height:1.2;color:#fff;margin-bottom:34px;letter-spacing:-.01em;text-wrap:balance}
-.ev-more h2:last-child{margin-bottom:0}
+.ev-more{text-align:center;margin:0 auto;max-width:980px}
+.ev-top{display:flex;flex-direction:column;min-height:calc(100svh - var(--pt) - 40px)}
+.ev-top .ev-more{margin-top:auto;padding-top:clamp(34px,5svh,80px)}
+.ev-join .ev-more{margin-top:clamp(80px,11svh,130px)}
+.ev-more h2{font-size:clamp(22px,2.3vw,33px);line-height:1.2;color:#fff;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .ev-more a{color:#ffb35c}
 .ev-intro a{text-decoration:none}
 .ev-intro a:hover,.ev-intro a:focus-visible{text-decoration:underline;text-underline-offset:3px}
@@ -466,7 +468,7 @@ EVENTS_CSS = """
 def _intro(title_html, paras_html, note_html, cal_data):
     return f'''<main>
 <section class="ev-intro">
-<div class="wrap">
+<div class="wrap ev-top">
 <div class="ev-grid">
 <div class="cal" aria-label="Event calendar" role="region">
 <div class="cal-head"><button type="button" data-m="-1" aria-label="Previous month">‹</button><h2 id="cal-month"></h2><button type="button" data-m="1" aria-label="Next month">›</button></div>
@@ -475,8 +477,9 @@ def _intro(title_html, paras_html, note_html, cal_data):
 </div>
 <div class="ev-copy">{title_html}{paras_html}</div>
 </div>
-<div class="ev-more">{note_html}</div>
+<div class="ev-more">{note_html.split("</h2>",1)[0]}</h2></div>
 </div>
+<div class="wrap ev-join"><div class="ev-more">{note_html.split("</h2>",1)[1]}</div></div>
 </section>
 <script type="application/json" id="cal-data">{_json.dumps(cal_data, ensure_ascii=False)}</script>
 '''
