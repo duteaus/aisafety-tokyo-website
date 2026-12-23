@@ -34,6 +34,6 @@
  .menu-open .menu-toggle span:last-child{transform:translateY(-4px) rotate(-45deg)}
 }
 /* Matched to aisafety.tokyo: light weight, sizes and spacing */
-.site-header{height:64px;font-weight:300;letter-spacing:.03em}
-.site-header .brand{font-size:clamp(19px,calc(19.4px + .423vw),28px);letter-spacing:.005em}
+.site-header{height:64px}
+.site-header .brand{font-size:clamp(19px,calc(19.4px + .423vw),28px)}
 @media(max-width:767px){.site-header{height:100px}.site-header .brand{font-size:31px}}
