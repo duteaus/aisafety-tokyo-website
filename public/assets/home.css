@@ -17,11 +17,11 @@ footer{flex-wrap:wrap}footer .legal{flex-basis:100%;font-size:14px;color:#555}
 @keyframes heroFade{from{opacity:0}}
 .home-content h1{font-size:clamp(48px,calc(49.75px + 3.04vw),112px);font-weight:300;letter-spacing:.02em;line-height:1.025}
 .home-description{max-width:min(40vw,620px);margin:66px auto 53px}
-.home-description p{font-size:clamp(19px,calc(19.4px + .423vw),28px);font-weight:300;letter-spacing:.033em;line-height:1.4}
+.home-description p{font-size:clamp(19px,calc(19.4px + .423vw),28px);font-weight:300;letter-spacing:.01em;line-height:1.4}
 .pill{min-height:70px;padding:0 68px;border-radius:300px;font-size:17px;font-weight:300;letter-spacing:.02em}
 footer{padding:14px var(--gutter) 47px}
 footer h2{font-size:clamp(26px,calc(22.7px + .78vw),40px);font-weight:300;letter-spacing:.02em}
-footer p{font-size:clamp(19px,calc(19.4px + .423vw),28px);font-weight:300;letter-spacing:.033em}
+footer p{font-size:clamp(19px,calc(19.4px + .423vw),28px);font-weight:300;letter-spacing:.01em}
 footer .legal{margin-top:20px;font-size:17px;font-weight:300;letter-spacing:.05em;color:var(--ink)}
 @media(max-width:767px){
  .home-hero{align-items:flex-start}

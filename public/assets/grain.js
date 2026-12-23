@@ -9,7 +9,8 @@
     for (var i = 0; i < d.length; i += 4) { var v = (Math.random() * 255) | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
     tc.putImageData(img, 0, 0); tiles.push(ctx.createPattern(t, 'repeat'));
   }
-  function size() { c.width = c.offsetWidth; c.height = c.offsetHeight; }
+  var dpr = Math.min(2, Math.max(1.5, window.devicePixelRatio || 1));
+  function size() { c.width = Math.round(c.offsetWidth * dpr); c.height = Math.round(c.offsetHeight * dpr); }
   var f = 0, last = 0, visible = true;
   function draw() {
     var p = tiles[f++ % tiles.length], x = (Math.random() * T) | 0, y = (Math.random() * T) | 0;
