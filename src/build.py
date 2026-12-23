@@ -59,7 +59,7 @@ def footer():
 </div>
 {"".join(cols)}
 </div>
-<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p>
+<p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association) · Corporate Number 2011005010403</p>
 </div></footer>
 <script src="assets/site.js"></script>
 <script src="assets/events.js"></script>
