@@ -491,7 +491,7 @@ def benkyokai(ph):
         ex = ''.join('<p>' + x.replace('href="/benkyoukai/', 'href="#') + '</p>' for x in e['x'])
         g = _gcal(e, d, m)
         gl = f'<div class="calendar-links"><a href="{g}">Google Calendar</a></div>' if g else ''
-        out += f'''<article class="event-card" id="{e['slug']}" data-year="{d.year}"><div class="event-image{'' if e['pic'] else ' none'}">{img}<span class="date-badge"><span>{_MON[d.month-1]}</span><strong>{d.day}</strong></span></div>
+        out += f'''<article class="event-card" id="{e['slug']}" data-year="{d.year}"><div class="event-image{'' if e['pic'] else ' none'}">{img}</div>
 <div class="event-info"><h2>{e['t']}</h2><div class="event-meta"><div>{e['d']}</div><div>{e['tm']}</div>{loc}{gl}</div><div class="excerpt">{ex}</div><a class="event-link" href="session.html#{e['slug']}">View Event →</a></div></article>
 '''
     title = '<h1 lang="ja">勉強会しませんか</h1>'
@@ -518,7 +518,7 @@ def _cards(evs, page):
         ex = ''.join('<p>' + x + '</p>' for x in e['x'])
         g = _gcal(e, d, m)
         gl = f'<div class="calendar-links"><a href="{g}">Google Calendar</a></div>' if g else ''
-        out += f'''<article class="event-card" id="{e['slug']}" data-year="{d.year}"><div class="event-image{'' if e.get('pic') else ' none'}">{img}<span class="date-badge"><span>{_MON[d.month-1]}</span><strong>{d.day}</strong></span></div>
+        out += f'''<article class="event-card" id="{e['slug']}" data-year="{d.year}"><div class="event-image{'' if e.get('pic') else ' none'}">{img}</div>
 <div class="event-info"><h2>{e['t']}</h2><div class="event-meta"><div>{e['d']}</div><div>{e['tm']}</div>{loc}{gl}</div><div class="excerpt">{ex}</div><a class="event-link" href="{page}#{e['slug']}">View Event →</a></div></article>
 '''
     return out
