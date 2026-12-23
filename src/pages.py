@@ -187,8 +187,6 @@ BOARD = [
      None),
 ]
 ADVISERS = [
-    ("André Röhm<span class=\"deg\">, PhD</span>", "AR", "Special Adviser", "Project Associate Professor, Information Physics &amp; Computing, The University of Tokyo",
-     "A physicist by training (PhD, TU Berlin), André researches information theory and the computational power of complex dynamical systems, including reservoir computing and photonic approaches to machine learning."),
     ("Colin Rowat<span class=\"deg\">, PhD</span>", "CR", "Special Adviser", "Senior Research Scientist, Rakuten Institute of Technology",
      "An interdisciplinary economic theorist based in Tokyo, Colin brings economics and finance insight to multidisciplinary teams. He was previously at the University of Birmingham, the Turing Institute, G-Research and the Economist Intelligence Unit."),
     ("Julian Schrittwieser", "JS", "Special Adviser", "AI researcher, Anthropic",
