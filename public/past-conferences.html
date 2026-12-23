@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="assets/header.css">
 <style>
 .strips{display:block}
-.strip{display:grid;grid-template-columns:35% minmax(0,1fr);column-gap:40px;margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
+.strip{display:grid;grid-template-columns:48% minmax(0,1fr);column-gap:clamp(32px,4vw,56px);margin-bottom:clamp(90px,9vw,120px);scroll-margin-top:110px}
 .strip:last-child{margin-bottom:0}
 .strip-img{position:relative;align-self:start;aspect-ratio:1.5;background:#3b3935;overflow:hidden}
 .strip-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
@@ -35,6 +35,8 @@
 @media (max-width:560px){.dirs{grid-template-columns:1fr}}
 
 
+.strip{grid-template-columns:35% minmax(0,1fr);column-gap:40px}
+@media (max-width:860px){.strip{grid-template-columns:minmax(0,1fr)}}
 .strip-foot .btns{display:flex;gap:10px;flex-wrap:wrap}
 .strip-foot .btn.ghost{background:transparent;box-shadow:inset 0 0 0 1.5px #b8ab97}
 .strip-foot .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px #b8ab97,0 0 0 5px rgba(236,160,91,.38)}
