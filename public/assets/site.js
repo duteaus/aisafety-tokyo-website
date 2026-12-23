@@ -16,7 +16,7 @@
   const soon = document.getElementById('soon-title');
   if (soon) {
     const names = {
-      benkyokai: 'Monthly study group', pizza: 'AI Safety Meetups', technical: 'Technical AI safety',
+      benkyokai: 'Monthly seminar', pizza: 'AI Safety Meetups', technical: 'Technical AI safety',
       governance: 'AI governance', incubator: 'Incubator program', academic: 'Academic organizations',
       government: 'Governmental organizations', private: 'Private sector', conference: 'Conference', training: 'Training programs', 'past-conferences': 'Past conferences', 'conference-2027': '2027 Tokyo Conference'
     };

@@ -10,7 +10,7 @@ FOOT_SUB = {"outreach": [("academic", "Academic organizations", "outreach.html#a
 # Navigation, from the "Website" sheet of the plan
 NAV = [
     ("about", "About", None, [("mission", "Our mission", "mission.html"), ("team", "Who we are", "team.html"), ("story", "Founding story", "story.html")]),
-    ("events", "Events", None, [("benkyokai", "Monthly study group", "benkyokai.html"), ("pizza", "AI Safety Meetups", "pizza.html")]),
+    ("events", "Events", None, [("benkyokai", "Monthly seminar", "benkyokai.html"), ("pizza", "AI Safety Meetups", "pizza.html")]),
     ("capacity", "Training", None, [("technical", "Technical AI safety", "technical.html"), ("governance", "AI governance", "governance.html"), ("incubator", "Incubator program", "incubator.html")]),
     ("outreach", "Outreach", "outreach.html", None),
     ("conference", "Conference", None, [("conference-2027", "2027 Tokyo Conference", "conference-2027.html"), ("past-conferences", "Past conferences", "past-conferences.html")]),
