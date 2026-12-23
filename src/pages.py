@@ -393,7 +393,7 @@ def _gcal(e, d, m):
     return 'https://www.google.com/calendar/render?' + _up.urlencode(q)
 
 EVENTS_CSS = """
-.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;--pt:clamp(96px,15svh,230px);padding:var(--pt) 0 clamp(150px,13vw,200px)}
+.ev-intro{position:relative;overflow:hidden;isolation:isolate;color:#f1ece4;background:linear-gradient(180deg,rgba(36,34,30,.62) 0%,rgba(36,34,30,.38) 45%,rgba(36,34,30,.12) 75%,rgba(24,22,19,.45) 100%),url(assets/hero.jpg) center bottom/cover no-repeat #3b3935;--pt:clamp(130px,29svh,260px);padding:var(--pt) 0 clamp(150px,13vw,200px)}
 .ev-intro>.wrap{max-width:1380px;padding:0 clamp(24px,4vw,64px)}
 .ev-intro::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--amber) 30%,var(--ember) 70%,transparent)}
 .lights{position:absolute;inset:-40px;pointer-events:none;z-index:-1}
