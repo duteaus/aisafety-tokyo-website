@@ -370,8 +370,8 @@ def home_page(fonts, search, hdr):
 <meta name="claude:search" content="{search}">
 {fonts}
 <link rel="stylesheet" href="assets/home.css"><link rel="stylesheet" href="assets/header.css"></head>
-<body class="home"><a class="skip" href="#page">Skip to Content</a>{hdr}<main id="page"><section class="home-hero"><img class="hero-image" src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset" fetchpriority="high"><div class="hero-shade"></div><div class="home-content"><h1 lang="ja">ようこそ</h1><div class="home-description"><p>Artificial intelligence is here, and it’s changing our world. Let’s make sure we get it right.</p></div><a class="pill" href="mission.html">Learn More</a></div></section></main><footer><h2>AI Safety Tokyo</h2><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p></footer>
-<script src="assets/site.js"></script></body></html>
+<body class="home"><a class="skip" href="#page">Skip to Content</a>{hdr}<main id="page"><section class="home-hero"><img class="hero-image" src="assets/hero.jpg" alt="Mount Fuji and Tokyo at sunset" fetchpriority="high"><div class="hero-shade"></div><canvas class="hero-grain" aria-hidden="true"></canvas><div class="home-content"><h1 lang="ja">ようこそ</h1><div class="home-description"><p>Artificial intelligence is here, and it’s changing our world. Let’s make sure we get it right.</p></div><a class="pill" href="mission.html">Learn More</a></div></section></main><footer><h2>AI Safety Tokyo</h2><p>email: <a href="mailto:{EMAIL}">{EMAIL}</a></p><p class="legal">© 2026 一般社団法人AI Safety Tokyo (AI Safety Tokyo General Incorporated Association)</p></footer>
+<script src="assets/site.js"></script><script src="assets/grain.js"></script></body></html>
 '''
 
 
